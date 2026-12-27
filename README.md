@@ -18,8 +18,8 @@ private details hidden. Saidia asks before it sends.
 
 https://github.com/user-attachments/assets/07c990d6-594b-428e-b03a-af3818b99be6
 
-> **Known problem in 0.1:** if you stop a WhatsApp message partway, Saidia can wrongly say it was sent.
-> Check the chat.
+> **Known problem in 0.1:** if you tap Stop before a WhatsApp message goes out, Saidia stops and doesn't
+> send it, but it can still say "Sent". Check the chat to be sure.
 
 ## Before you try it
 
