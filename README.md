@@ -1,36 +1,42 @@
-
-
-
-
-
-
-
-
 # Saidia
 
-Saidia is an Android app that uses your phone for you. You say or type what you want, such as
-"turn on dark mode" or "set a timer for ten minutes", and it opens apps, taps, types and scrolls
-until it's done. You can stop it at any time.
+**AI for the phone you already have.** Saidia is a free, open-source Android app that uses your phone
+for you. Say or type what you want, such as "turn on dark mode" or "set a timer for ten minutes", and
+it opens apps, taps, types and scrolls until it's done. You can stop it at any time.
 
-https://github.com/user-attachments/assets/07c990d6-594b-428e-b03a-af3818b99be6
+[Install it](#install-it) · [Website](https://saidia.app) · [Ask a question](https://github.com/getsaidia/saidia/discussions) · [Help build it](CONTRIBUTING.md)
+
+## See it work
+
+**"Search YouTube for piano music."** A real recording on a Samsung Galaxy A10s: one take, with sound. An
+account icon is covered.
 
 https://github.com/user-attachments/assets/a1e18046-d7e2-4e22-bef2-70dfca8903e9
 
-An unedited recording: someone asks Saidia to search YouTube for piano music, and Saidia opens the results.
+**"Tell Mum good evening on WhatsApp."** A real recording on a Redmi Pad 2 Pro 5G: one take, with sound and
+private details hidden. Saidia asks before it sends.
+
+https://github.com/user-attachments/assets/07c990d6-594b-428e-b03a-af3818b99be6
+
+> **Known problem in 0.1:** if you stop a WhatsApp message partway, Saidia can wrongly say it was sent.
+> Check the chat.
+
+## Before you try it
 
 Most assistants need a new phone or a new gadget. Saidia is for the Android phone you already have: it
 works the apps that are on it, the way you would.
 
-It's an early preview. It makes mistakes, so watch it work, and don't rely on it for anything
-important. For now it understands English only, and you must be 18 or older to use it.
-
-- **Website and a short demo:** https://saidia.app
-- **Privacy policy:** https://saidia.app/privacy
+- **It's an early preview.** It makes mistakes, so watch it work, and don't rely on it for anything
+  important.
+- **You need** Android 8.0 or newer, and you must be 18 or older. For now Saidia understands English
+  only, and it installs from a computer with a USB cable.
+- **We've tested it on** a Redmi Pad 2 Pro 5G tablet (Android 16), a Redmi phone (Android 13) and a
+  Samsung Galaxy A10s (Android 11). Other Android phones may work, but we haven't checked them.
+  [Tell us how it goes on yours](https://github.com/getsaidia/saidia/issues/2).
+- **What it sends and keeps** is explained [below](#what-leaves-your-phone-and-when) and in the
+  [privacy policy](https://saidia.app/privacy).
 - **The name:** "Saidia" means "help" in Swahili. The voice you call is "Felix", a name that's easy
   to say.
-
-**Phones we've tested it on:** a Xiaomi tablet (Android 16), a Redmi phone (Android 13) and a Samsung
-Galaxy A10s (Android 11). Other Android phones may work, but we haven't checked them.
 
 ## How it works
 
