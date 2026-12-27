@@ -241,6 +241,7 @@ The app used to be called Valet, so you'll still see that name in the code.
 
 - **Found a bug?** Open an issue: https://github.com/getsaidia/saidia/issues. Say your phone's model
   and Android version. Please don't attach a saved run or a screenshot that shows someone's messages.
+- **A question or an idea?** Start a discussion: https://github.com/getsaidia/saidia/discussions.
 - **Found a security problem?** Don't open a public issue. See [SECURITY.md](SECURITY.md).
 - **Want to help build it?** See [CONTRIBUTING.md](CONTRIBUTING.md).
 
