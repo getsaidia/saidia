@@ -1,0 +1,53 @@
+{
+ "source": "pixel7-gemma4e2b-1/autorotate-off_w1_r1_brainoffline.jsonl",
+ "limit": 15,
+ "first": "4fdc36ceaa3cdb32",
+ "steps": [
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "open_quick_settings",
+   "wait": false,
+   "before": "4fdc36ceaa3cdb32",
+   "after": "15ff8fe033caabaa"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [27]",
+   "wait": false,
+   "before": "15ff8fe033caabaa",
+   "after": "a22057884c3f2baa"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [11]",
+   "wait": false,
+   "before": "a22057884c3f2baa",
+   "after": "c1dd1932cfa61896"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll down",
+   "wait": false,
+   "before": "c1dd1932cfa61896",
+   "after": "c1dd1932cfa61896"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll down",
+   "wait": false,
+   "before": "c1dd1932cfa61896",
+   "after": "c1dd1932cfa61896"
+  }
+ ],
+ "expected": null
+}

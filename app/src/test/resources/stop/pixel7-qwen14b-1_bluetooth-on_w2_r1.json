@@ -1,0 +1,107 @@
+{
+ "source": "pixel7-qwen14b-1/bluetooth-on_w2_r1.jsonl",
+ "limit": 15,
+ "first": "c85a1e1f405e580c",
+ "steps": [
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "open_quick_settings",
+   "wait": false,
+   "before": "c85a1e1f405e580c",
+   "after": "e27b7396b1dd0d9c"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "long_press [11]",
+   "wait": false,
+   "before": "e27b7396b1dd0d9c",
+   "after": "e27b7396b1dd0d9c"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [11]",
+   "wait": false,
+   "before": "e27b7396b1dd0d9c",
+   "after": "bc3b12047eca1b01"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "open_app Settings",
+   "wait": false,
+   "before": "bc3b12047eca1b01",
+   "after": "a22057884c3f2baa"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll down",
+   "wait": false,
+   "before": "a22057884c3f2baa",
+   "after": "aa3a17f6eb39ab22"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll down",
+   "wait": false,
+   "before": "aa3a17f6eb39ab22",
+   "after": "d14eb7520d37480b"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll down",
+   "wait": false,
+   "before": "d14eb7520d37480b",
+   "after": "d14eb7520d37480b"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll up",
+   "wait": false,
+   "before": "d14eb7520d37480b",
+   "after": "460162d0d11b73b9"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll down",
+   "wait": false,
+   "before": "460162d0d11b73b9",
+   "after": "d14eb7520d37480b"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll down",
+   "wait": false,
+   "before": "d14eb7520d37480b",
+   "after": "d14eb7520d37480b"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [1]",
+   "wait": false,
+   "before": "d14eb7520d37480b",
+   "after": "319133ed9a3e7e92"
+  }
+ ],
+ "expected": null
+}

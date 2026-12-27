@@ -1,0 +1,17 @@
+{
+ "source": "pixel7-gemma4e2b-1/clock-timer-5min_w1_r1.jsonl",
+ "limit": 15,
+ "first": "4fdc36ceaa3cdb32",
+ "steps": [
+  {
+   "outcome": "failed",
+   "kind": "action",
+   "by": "model",
+   "key": "open_app Google",
+   "wait": false,
+   "before": "4fdc36ceaa3cdb32",
+   "after": "4fdc36ceaa3cdb32"
+  }
+ ],
+ "expected": null
+}

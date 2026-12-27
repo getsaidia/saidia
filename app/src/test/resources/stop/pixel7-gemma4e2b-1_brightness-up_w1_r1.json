@@ -1,0 +1,47 @@
+{
+ "source": "pixel7-gemma4e2b-1/brightness-up_w1_r1.jsonl",
+ "limit": 15,
+ "first": "3493e31c9b21d0e3",
+ "steps": [
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "open_quick_settings",
+   "wait": false,
+   "before": "3493e31c9b21d0e3",
+   "after": "4228f8346dc3d39d"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [8]",
+   "wait": false,
+   "before": "4228f8346dc3d39d",
+   "after": "4228f8346dc3d39d"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [8]",
+   "wait": false,
+   "before": "4228f8346dc3d39d",
+   "after": "4228f8346dc3d39d"
+  },
+  {
+   "outcome": "failed",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [8]",
+   "wait": false,
+   "before": "4228f8346dc3d39d",
+   "after": "4228f8346dc3d39d"
+  }
+ ],
+ "expected": {
+  "step": 4,
+  "kind": "repeat"
+ }
+}

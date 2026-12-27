@@ -1,0 +1,65 @@
+{
+ "source": "pixel7-qwen14b-1/bluetooth-off_w2_r1.jsonl",
+ "limit": 15,
+ "first": "4fdc36ceaa3cdb32",
+ "steps": [
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "open_quick_settings",
+   "wait": false,
+   "before": "4fdc36ceaa3cdb32",
+   "after": "4228f8346dc3d39d"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [11]",
+   "wait": false,
+   "before": "4228f8346dc3d39d",
+   "after": "39eaefd7dc0f8fc2"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "long_press [2]",
+   "wait": false,
+   "before": "39eaefd7dc0f8fc2",
+   "after": "39eaefd7dc0f8fc2"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [2]",
+   "wait": false,
+   "before": "39eaefd7dc0f8fc2",
+   "after": "39eaefd7dc0f8fc2"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [2]",
+   "wait": false,
+   "before": "39eaefd7dc0f8fc2",
+   "after": "39eaefd7dc0f8fc2"
+  },
+  {
+   "outcome": "failed",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [2]",
+   "wait": false,
+   "before": "39eaefd7dc0f8fc2",
+   "after": "39eaefd7dc0f8fc2"
+  }
+ ],
+ "expected": {
+  "step": 5,
+  "kind": "unchanged"
+ }
+}

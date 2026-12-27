@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Tells Android what Valet's accessibility service may do.
+  canRetrieveWindowContent: read the screen as a tree of elements.
+  canPerformGestures: tap and swipe anywhere (used as a fallback in later items).
+  canTakeScreenshot: a shrunk screenshot for a cloud brain when the screen's text isn't
+    enough (Android 11 and later; hands/ScreenCapture.kt, brain/ScreenshotRule.kt).
+  typeWindowStateChanged: wake the service when a new app or screen opens.
+  typeWindowsChanged: also wake it when windows appear or go away, like a second
+    pane on a tablet, a dialog or the keyboard.
+  typeWindowContentChanged, typeViewScrolled: content loading or moving, used to
+    tell when a new screen has finished changing.
+  notificationTimeout: Android groups events of one kind that arrive within this
+    many milliseconds; kept short so the settle wait can react quickly.
+  flagIncludeNotImportantViews: also report layout containers, so the full tree is visible.
+  flagReportViewIds: include each element's resource id, e.g. com.android.settings:id/title.
+  flagRetrieveInteractiveWindows: read every window on screen, not only the focused one.
+  isAccessibilityTool (Android 12+): lets Valet read views apps mark accessibilityDataSensitive
+    (Android 16+). Set per build type in app/build.gradle.kts: on for debug, off for release.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/accessibility_description"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowsChanged|typeWindowContentChanged|typeViewScrolled"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault|flagIncludeNotImportantViews|flagReportViewIds|flagRetrieveInteractiveWindows"
+    android:canRetrieveWindowContent="true"
+    android:canPerformGestures="true"
+    android:canTakeScreenshot="true"
+    android:isAccessibilityTool="@bool/valet_accessibility_tool"
+    android:notificationTimeout="100" />

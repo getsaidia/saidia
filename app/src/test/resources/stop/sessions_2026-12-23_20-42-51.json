@@ -1,0 +1,74 @@
+{
+ "source": "sessions/2026-12-23_20-42-51.jsonl",
+ "limit": 30,
+ "first": "455546ead0138434",
+ "steps": [
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "back",
+   "wait": false,
+   "before": "455546ead0138434",
+   "after": "e7f7a56a2e58ddcb"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [38]",
+   "wait": false,
+   "before": "e7f7a56a2e58ddcb",
+   "after": "30048cae95565fe9"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "home",
+   "wait": false,
+   "before": "30048cae95565fe9",
+   "after": "d6aace8885d7e57d"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [39]",
+   "wait": false,
+   "before": "d6aace8885d7e57d",
+   "after": "0a72a3d0f064646b"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "open_app Slack",
+   "wait": false,
+   "before": "0a72a3d0f064646b",
+   "after": "0a72a3d0f064646b"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "open_app Slack",
+   "wait": false,
+   "before": "0a72a3d0f064646b",
+   "after": "0a72a3d0f064646b"
+  },
+  {
+   "outcome": "failed",
+   "kind": "action",
+   "by": "model",
+   "key": "open_app Slack",
+   "wait": false,
+   "before": "0a72a3d0f064646b",
+   "after": "0a72a3d0f064646b"
+  }
+ ],
+ "expected": {
+  "step": 7,
+  "kind": "repeat"
+ }
+}

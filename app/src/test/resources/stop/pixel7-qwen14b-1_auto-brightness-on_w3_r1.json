@@ -1,0 +1,119 @@
+{
+ "source": "pixel7-qwen14b-1/auto-brightness-on_w3_r1.jsonl",
+ "limit": 15,
+ "first": "4fdc36ceaa3cdb32",
+ "steps": [
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "open_quick_settings",
+   "wait": false,
+   "before": "4fdc36ceaa3cdb32",
+   "after": "26b644749e077af5"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [13]",
+   "wait": false,
+   "before": "26b644749e077af5",
+   "after": "26b644749e077af5"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll right",
+   "wait": false,
+   "before": "26b644749e077af5",
+   "after": "26b644749e077af5"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll right",
+   "wait": false,
+   "before": "26b644749e077af5",
+   "after": "26b644749e077af5"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [32]",
+   "wait": false,
+   "before": "26b644749e077af5",
+   "after": "a22057884c3f2baa"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll down",
+   "wait": false,
+   "before": "a22057884c3f2baa",
+   "after": "aa3a17f6eb39ab22"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll down",
+   "wait": false,
+   "before": "aa3a17f6eb39ab22",
+   "after": "d14eb7520d37480b"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll down",
+   "wait": false,
+   "before": "d14eb7520d37480b",
+   "after": "d14eb7520d37480b"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll down",
+   "wait": false,
+   "before": "d14eb7520d37480b",
+   "after": "d14eb7520d37480b"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll up",
+   "wait": false,
+   "before": "d14eb7520d37480b",
+   "after": "460162d0d11b73b9"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [7]",
+   "wait": false,
+   "before": "460162d0d11b73b9",
+   "after": "75eec6bcc937c4b0"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "done",
+   "by": "model",
+   "key": "done",
+   "wait": false,
+   "before": "75eec6bcc937c4b0",
+   "after": "75eec6bcc937c4b0"
+  }
+ ],
+ "expected": {
+  "step": 4,
+  "kind": "unchanged"
+ }
+}

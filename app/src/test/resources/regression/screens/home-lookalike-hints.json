@@ -1,0 +1,1833 @@
+{
+ "name": "home-lookalike-hints",
+ "note": "Two identical 'Mark as complete' buttons must be told apart (C11)",
+ "source": "2026-12-24_03-23-31.jsonl step 1",
+ "writer": "2026-12-24",
+ "expect": [
+  "button \"Mark as complete\" (1 of 2)",
+  "button \"Mark as complete\" (2 of 2)"
+ ],
+ "reject": [
+  "button \"Mark as complete\" (long-press)"
+ ],
+ "raw": {
+  "writer": "2026-12-24",
+  "screen": [
+   0,
+   0,
+   2560,
+   1600
+  ],
+  "apps": {
+   "com.miui.home": "Home screen"
+  },
+  "windows": [
+   {
+    "title": "System launcher",
+    "kind": "App",
+    "package": "com.miui.home",
+    "box": [
+     0,
+     0,
+     2560,
+     1600
+    ],
+    "focused": true,
+    "root": {
+     "class": "FrameLayout",
+     "box": [
+      0,
+      0,
+      2560,
+      1600
+     ],
+     "children": [
+      {
+       "class": "LinearLayout",
+       "box": [
+        0,
+        0,
+        2560,
+        1600
+       ],
+       "children": [
+        {
+         "class": "FrameLayout",
+         "box": [
+          0,
+          0,
+          2560,
+          1600
+         ],
+         "id": "content",
+         "children": [
+          {
+           "class": "FrameLayout",
+           "box": [
+            0,
+            0,
+            2560,
+            1600
+           ],
+           "children": [
+            {
+             "class": "FrameLayout",
+             "box": [
+              0,
+              0,
+              2560,
+              1600
+             ],
+             "id": "fl_container",
+             "children": [
+              {
+               "class": "FrameLayout",
+               "box": [
+                0,
+                0,
+                2560,
+                1600
+               ],
+               "id": "split_layer",
+               "children": [
+                {
+                 "class": "FrameLayout",
+                 "box": [
+                  0,
+                  0,
+                  2560,
+                  1600
+                 ],
+                 "id": "shortcut_menu_layer",
+                 "children": [
+                  {
+                   "class": "View",
+                   "box": [
+                    0,
+                    0,
+                    2560,
+                    1600
+                   ],
+                   "id": "drag_layer_background"
+                  },
+                  {
+                   "class": "FrameLayout",
+                   "box": [
+                    0,
+                    0,
+                    2560,
+                    1600
+                   ],
+                   "id": "drag_layer",
+                   "children": [
+                    {
+                     "class": "FrameLayout",
+                     "box": [
+                      0,
+                      0,
+                      2560,
+                      1600
+                     ],
+                     "id": "drag_view_container"
+                    },
+                    {
+                     "class": "FrameLayout",
+                     "box": [
+                      0,
+                      0,
+                      2560,
+                      1600
+                     ],
+                     "id": "screen",
+                     "children": [
+                      {
+                       "class": "FrameLayout",
+                       "box": [
+                        0,
+                        0,
+                        2560,
+                        1600
+                       ],
+                       "id": "all_apps_container",
+                       "children": [
+                        {
+                         "class": "View",
+                         "box": [
+                          0,
+                          0,
+                          2560,
+                          1600
+                         ],
+                         "id": "scrim_view",
+                         "visible": false
+                        }
+                       ]
+                      },
+                      {
+                       "class": "FrameLayout",
+                       "box": [
+                        0,
+                        0,
+                        2560,
+                        1600
+                       ],
+                       "id": "screen_content",
+                       "children": [
+                        {
+                         "class": "ViewGroup",
+                         "box": [
+                          0,
+                          0,
+                          2560,
+                          1600
+                         ],
+                         "id": "workspace",
+                         "children": [
+                          {
+                           "class": "FrameLayout",
+                           "box": [
+                            0,
+                            0,
+                            2560,
+                            1600
+                           ],
+                           "children": [
+                            {
+                             "class": "ViewGroup",
+                             "box": [
+                              0,
+                              0,
+                              2560,
+                              1600
+                             ],
+                             "children": [
+                              {
+                               "class": "RelativeLayout",
+                               "box": [
+                                326,
+                                60,
+                                1598,
+                                696
+                               ],
+                               "desc": "Google",
+                               "clickable": true,
+                               "longClickable": true,
+                               "children": [
+                                {
+                                 "class": "FrameLayout",
+                                 "box": [
+                                  358,
+                                  92,
+                                  1566,
+                                  664
+                                 ],
+                                 "id": "widget_container",
+                                 "children": [
+                                  {
+                                   "class": "AppWidgetHostView",
+                                   "box": [
+                                    358,
+                                    92,
+                                    1566,
+                                    664
+                                   ],
+                                   "desc": "GoogleSearch",
+                                   "longClickable": true,
+                                   "children": [
+                                    {
+                                     "class": "FrameLayout",
+                                     "box": [
+                                      358,
+                                      322,
+                                      1566,
+                                      434
+                                     ],
+                                     "id": "googleapp_search_widget_ghost_tap_targets",
+                                     "children": [
+                                      {
+                                       "class": "LinearLayout",
+                                       "box": [
+                                        358,
+                                        334,
+                                        1566,
+                                        422
+                                       ],
+                                       "id": "googleapp_search_widget_ghost_tap_targets_4dp",
+                                       "children": [
+                                        {
+                                         "class": "FrameLayout",
+                                         "box": [
+                                          358,
+                                          334,
+                                          434,
+                                          422
+                                         ],
+                                         "id": "googleapp_search_widget_ghost_google_logo",
+                                         "clickable": true
+                                        },
+                                        {
+                                         "class": "FrameLayout",
+                                         "box": [
+                                          434,
+                                          334,
+                                          1414,
+                                          422
+                                         ],
+                                         "id": "googleapp_search_widget_ghost_text_search",
+                                         "clickable": true
+                                        },
+                                        {
+                                         "class": "FrameLayout",
+                                         "box": [
+                                          1414,
+                                          334,
+                                          1490,
+                                          422
+                                         ],
+                                         "id": "googleapp_search_widget_ghost_voice_search",
+                                         "clickable": true
+                                        },
+                                        {
+                                         "class": "FrameLayout",
+                                         "box": [
+                                          1490,
+                                          334,
+                                          1566,
+                                          422
+                                         ],
+                                         "id": "googleapp_search_widget_ghost_lens",
+                                         "clickable": true
+                                        }
+                                       ]
+                                      },
+                                      {
+                                       "class": "FrameLayout",
+                                       "box": [
+                                        358,
+                                        340,
+                                        1566,
+                                        416
+                                       ],
+                                       "id": "googleapp_search_widget_two_right_icons",
+                                       "children": [
+                                        {
+                                         "class": "ImageView",
+                                         "box": [
+                                          358,
+                                          340,
+                                          1566,
+                                          416
+                                         ],
+                                         "id": "background"
+                                        },
+                                        {
+                                         "class": "ImageView",
+                                         "box": [
+                                          358,
+                                          340,
+                                          1566,
+                                          416
+                                         ],
+                                         "id": "googleapp_search_widget_background_protection"
+                                        },
+                                        {
+                                         "class": "ImageView",
+                                         "box": [
+                                          358,
+                                          340,
+                                          1566,
+                                          416
+                                         ],
+                                         "desc": "Google Search",
+                                         "id": "googleapp_search_widget_background",
+                                         "clickable": true
+                                        },
+                                        {
+                                         "class": "LinearLayout",
+                                         "box": [
+                                          358,
+                                          340,
+                                          1566,
+                                          416
+                                         ],
+                                         "id": "googleapp_search_plate",
+                                         "children": [
+                                          {
+                                           "class": "FrameLayout",
+                                           "box": [
+                                            358,
+                                            340,
+                                            434,
+                                            416
+                                           ],
+                                           "children": [
+                                            {
+                                             "class": "ImageButton",
+                                             "box": [
+                                              358,
+                                              340,
+                                              434,
+                                              416
+                                             ],
+                                             "desc": "Google app",
+                                             "id": "googleapp_search_widget_google_logo",
+                                             "clickable": true
+                                            }
+                                           ]
+                                          },
+                                          {
+                                           "class": "FrameLayout",
+                                           "box": [
+                                            434,
+                                            340,
+                                            1414,
+                                            416
+                                           ],
+                                           "id": "googleapp_search_edit_frame"
+                                          },
+                                          {
+                                           "class": "FrameLayout",
+                                           "box": [
+                                            1414,
+                                            340,
+                                            1490,
+                                            416
+                                           ],
+                                           "children": [
+                                            {
+                                             "class": "ImageButton",
+                                             "box": [
+                                              1414,
+                                              340,
+                                              1490,
+                                              416
+                                             ],
+                                             "desc": "Voice search",
+                                             "id": "googleapp_search_widget_voice_btn",
+                                             "clickable": true
+                                            }
+                                           ]
+                                          },
+                                          {
+                                           "class": "FrameLayout",
+                                           "box": [
+                                            1414,
+                                            340,
+                                            1414,
+                                            416
+                                           ],
+                                           "visible": false
+                                          },
+                                          {
+                                           "class": "FrameLayout",
+                                           "box": [
+                                            1490,
+                                            340,
+                                            1566,
+                                            416
+                                           ],
+                                           "children": [
+                                            {
+                                             "class": "ImageButton",
+                                             "box": [
+                                              1490,
+                                              340,
+                                              1566,
+                                              416
+                                             ],
+                                             "desc": "Camera search",
+                                             "id": "googleapp_search_widget_lens_btn",
+                                             "clickable": true
+                                            }
+                                           ]
+                                          }
+                                         ]
+                                        }
+                                       ]
+                                      }
+                                     ]
+                                    }
+                                   ]
+                                  }
+                                 ]
+                                },
+                                {
+                                 "class": "FrameLayout",
+                                 "box": [
+                                  326,
+                                  664,
+                                  1598,
+                                  696
+                                 ],
+                                 "id": "icon_title_container"
+                                }
+                               ]
+                              },
+                              {
+                               "class": "RelativeLayout",
+                               "box": [
+                                1598,
+                                60,
+                                2234,
+                                696
+                               ],
+                               "desc": "Tasks",
+                               "clickable": true,
+                               "longClickable": true,
+                               "children": [
+                                {
+                                 "class": "FrameLayout",
+                                 "box": [
+                                  1630,
+                                  92,
+                                  2202,
+                                  664
+                                 ],
+                                 "id": "widget_container",
+                                 "children": [
+                                  {
+                                   "class": "AppWidgetHostView",
+                                   "box": [
+                                    1630,
+                                    92,
+                                    2202,
+                                    664
+                                   ],
+                                   "desc": "List",
+                                   "longClickable": true,
+                                   "children": [
+                                    {
+                                     "class": "FrameLayout",
+                                     "box": [
+                                      1630,
+                                      92,
+                                      2202,
+                                      664
+                                     ],
+                                     "id": "rootView",
+                                     "children": [
+                                      {
+                                       "class": "LinearLayout",
+                                       "box": [
+                                        1630,
+                                        92,
+                                        2202,
+                                        664
+                                       ],
+                                       "id": "background",
+                                       "children": [
+                                        {
+                                         "class": "FrameLayout",
+                                         "box": [
+                                          1630,
+                                          92,
+                                          2202,
+                                          664
+                                         ],
+                                         "id": "glance_view_id_000",
+                                         "children": [
+                                          {
+                                           "class": "ListView",
+                                           "box": [
+                                            1630,
+                                            92,
+                                            2202,
+                                            664
+                                           ],
+                                           "id": "glance_view_id_001",
+                                           "focused": true,
+                                           "children": [
+                                            {
+                                             "class": "AppWidgetHostView",
+                                             "box": [
+                                              1630,
+                                              92,
+                                              2202,
+                                              190
+                                             ],
+                                             "clickable": true,
+                                             "row": 0,
+                                             "column": 0,
+                                             "children": [
+                                              {
+                                               "class": "FrameLayout",
+                                               "box": [
+                                                1630,
+                                                92,
+                                                2202,
+                                                190
+                                               ],
+                                               "id": "rootView",
+                                               "children": [
+                                                {
+                                                 "class": "FrameLayout",
+                                                 "box": [
+                                                  1630,
+                                                  92,
+                                                  2202,
+                                                  190
+                                                 ],
+                                                 "id": "glance_view_id_000",
+                                                 "children": [
+                                                  {
+                                                   "class": "LinearLayout",
+                                                   "box": [
+                                                    1630,
+                                                    92,
+                                                    2202,
+                                                    190
+                                                   ],
+                                                   "id": "glance_view_id_001",
+                                                   "children": [
+                                                    {
+                                                     "class": "LinearLayout",
+                                                     "box": [
+                                                      1655,
+                                                      116,
+                                                      2097,
+                                                      165
+                                                     ],
+                                                     "id": "glance_view_id_002",
+                                                     "children": [
+                                                      {
+                                                       "class": "TextView",
+                                                       "box": [
+                                                        1655,
+                                                        122,
+                                                        1766,
+                                                        158
+                                                       ],
+                                                       "text": "My Tasks",
+                                                       "id": "glance_view_id_003"
+                                                      },
+                                                      {
+                                                       "class": "ImageView",
+                                                       "box": [
+                                                        1766,
+                                                        116,
+                                                        1815,
+                                                        165
+                                                       ],
+                                                       "id": "glance_view_id_004"
+                                                      }
+                                                     ]
+                                                    },
+                                                    {
+                                                     "class": "FrameLayout",
+                                                     "box": [
+                                                      2097,
+                                                      92,
+                                                      2190,
+                                                      190
+                                                     ],
+                                                     "id": "glance_view_id_005",
+                                                     "clickable": true,
+                                                     "children": [
+                                                      {
+                                                       "class": "ImageView",
+                                                       "box": [
+                                                        2097,
+                                                        92,
+                                                        2190,
+                                                        190
+                                                       ],
+                                                       "id": "glance_view_id_006"
+                                                      },
+                                                      {
+                                                       "class": "ImageView",
+                                                       "box": [
+                                                        2097,
+                                                        92,
+                                                        2190,
+                                                        190
+                                                       ],
+                                                       "id": "glance_view_id_009"
+                                                      },
+                                                      {
+                                                       "class": "FrameLayout",
+                                                       "box": [
+                                                        2097,
+                                                        92,
+                                                        2190,
+                                                        190
+                                                       ],
+                                                       "id": "glance_view_id_007",
+                                                       "children": [
+                                                        {
+                                                         "class": "ImageView",
+                                                         "box": [
+                                                          2119,
+                                                          116,
+                                                          2168,
+                                                          165
+                                                         ],
+                                                         "desc": "Create new task",
+                                                         "id": "glance_view_id_008"
+                                                        }
+                                                       ]
+                                                      }
+                                                     ]
+                                                    }
+                                                   ]
+                                                  }
+                                                 ]
+                                                }
+                                               ]
+                                              }
+                                             ]
+                                            },
+                                            {
+                                             "class": "AppWidgetHostView",
+                                             "box": [
+                                              1630,
+                                              190,
+                                              2202,
+                                              288
+                                             ],
+                                             "clickable": true,
+                                             "row": 1,
+                                             "column": 0,
+                                             "children": [
+                                              {
+                                               "class": "FrameLayout",
+                                               "box": [
+                                                1630,
+                                                190,
+                                                2202,
+                                                288
+                                               ],
+                                               "id": "rootView",
+                                               "children": [
+                                                {
+                                                 "class": "FrameLayout",
+                                                 "box": [
+                                                  1630,
+                                                  190,
+                                                  2202,
+                                                  288
+                                                 ],
+                                                 "id": "glance_view_id_000",
+                                                 "children": [
+                                                  {
+                                                   "class": "LinearLayout",
+                                                   "box": [
+                                                    1630,
+                                                    190,
+                                                    2202,
+                                                    288
+                                                   ],
+                                                   "id": "glance_view_id_001",
+                                                   "children": [
+                                                    {
+                                                     "class": "FrameLayout",
+                                                     "box": [
+                                                      1630,
+                                                      190,
+                                                      1736,
+                                                      288
+                                                     ],
+                                                     "id": "glance_view_id_003",
+                                                     "clickable": true,
+                                                     "children": [
+                                                      {
+                                                       "class": "ImageView",
+                                                       "box": [
+                                                        1630,
+                                                        190,
+                                                        1736,
+                                                        288
+                                                       ],
+                                                       "id": "glance_view_id_006"
+                                                      },
+                                                      {
+                                                       "class": "FrameLayout",
+                                                       "box": [
+                                                        1630,
+                                                        190,
+                                                        1736,
+                                                        288
+                                                       ],
+                                                       "id": "glance_view_id_004",
+                                                       "children": [
+                                                        {
+                                                         "class": "FrameLayout",
+                                                         "box": [
+                                                          1658,
+                                                          190,
+                                                          1708,
+                                                          244
+                                                         ],
+                                                         "id": "glance_view_id_005",
+                                                         "children": [
+                                                          {
+                                                           "class": "FrameLayout",
+                                                           "box": [
+                                                            1658,
+                                                            190,
+                                                            1708,
+                                                            244
+                                                           ],
+                                                           "children": [
+                                                            {
+                                                             "class": "ImageView",
+                                                             "box": [
+                                                              1658,
+                                                              192,
+                                                              1708,
+                                                              242
+                                                             ],
+                                                             "id": "checkbox_ripple"
+                                                            },
+                                                            {
+                                                             "class": "ImageView",
+                                                             "box": [
+                                                              1658,
+                                                              192,
+                                                              1707,
+                                                              241
+                                                             ],
+                                                             "desc": "Mark as complete",
+                                                             "id": "mark_complete_circle"
+                                                            },
+                                                            {
+                                                             "class": "FrameLayout",
+                                                             "box": [
+                                                              1675,
+                                                              190,
+                                                              1691,
+                                                              244
+                                                             ],
+                                                             "id": "alignment_frame",
+                                                             "children": [
+                                                              {
+                                                               "class": "FrameLayout",
+                                                               "box": [
+                                                                1675,
+                                                                199,
+                                                                1691,
+                                                                235
+                                                               ],
+                                                               "id": "rootView",
+                                                               "children": [
+                                                                {
+                                                                 "class": "TextView",
+                                                                 "box": [
+                                                                  1675,
+                                                                  199,
+                                                                  1691,
+                                                                  235
+                                                                 ],
+                                                                 "id": "glance_view_id_000"
+                                                                }
+                                                               ]
+                                                              }
+                                                             ]
+                                                            }
+                                                           ]
+                                                          }
+                                                         ]
+                                                        }
+                                                       ]
+                                                      }
+                                                     ]
+                                                    },
+                                                    {
+                                                     "class": "FrameLayout",
+                                                     "box": [
+                                                      1630,
+                                                      190,
+                                                      1630,
+                                                      288
+                                                     ],
+                                                     "id": "glance_view_id_002",
+                                                     "visible": false
+                                                    },
+                                                    {
+                                                     "class": "LinearLayout",
+                                                     "box": [
+                                                      1736,
+                                                      190,
+                                                      2202,
+                                                      244
+                                                     ],
+                                                     "id": "glance_view_id_007",
+                                                     "children": [
+                                                      {
+                                                       "class": "LinearLayout",
+                                                       "box": [
+                                                        1736,
+                                                        199,
+                                                        2190,
+                                                        235
+                                                       ],
+                                                       "id": "glance_view_id_008",
+                                                       "children": [
+                                                        {
+                                                         "class": "TextView",
+                                                         "box": [
+                                                          1736,
+                                                          199,
+                                                          2190,
+                                                          235
+                                                         ],
+                                                         "text": "<PRIVATE_1> (Today)",
+                                                         "id": "glance_view_id_009"
+                                                        }
+                                                       ]
+                                                      }
+                                                     ]
+                                                    }
+                                                   ]
+                                                  }
+                                                 ]
+                                                }
+                                               ]
+                                              }
+                                             ]
+                                            },
+                                            {
+                                             "class": "AppWidgetHostView",
+                                             "box": [
+                                              1630,
+                                              288,
+                                              2202,
+                                              386
+                                             ],
+                                             "clickable": true,
+                                             "row": 2,
+                                             "column": 0,
+                                             "children": [
+                                              {
+                                               "class": "FrameLayout",
+                                               "box": [
+                                                1630,
+                                                288,
+                                                2202,
+                                                386
+                                               ],
+                                               "id": "rootView",
+                                               "children": [
+                                                {
+                                                 "class": "FrameLayout",
+                                                 "box": [
+                                                  1630,
+                                                  288,
+                                                  2202,
+                                                  386
+                                                 ],
+                                                 "id": "glance_view_id_000",
+                                                 "children": [
+                                                  {
+                                                   "class": "LinearLayout",
+                                                   "box": [
+                                                    1630,
+                                                    288,
+                                                    2202,
+                                                    386
+                                                   ],
+                                                   "id": "glance_view_id_001",
+                                                   "children": [
+                                                    {
+                                                     "class": "FrameLayout",
+                                                     "box": [
+                                                      1630,
+                                                      288,
+                                                      1736,
+                                                      386
+                                                     ],
+                                                     "id": "glance_view_id_003",
+                                                     "clickable": true,
+                                                     "children": [
+                                                      {
+                                                       "class": "ImageView",
+                                                       "box": [
+                                                        1630,
+                                                        288,
+                                                        1736,
+                                                        386
+                                                       ],
+                                                       "id": "glance_view_id_006"
+                                                      },
+                                                      {
+                                                       "class": "FrameLayout",
+                                                       "box": [
+                                                        1630,
+                                                        288,
+                                                        1736,
+                                                        386
+                                                       ],
+                                                       "id": "glance_view_id_004",
+                                                       "children": [
+                                                        {
+                                                         "class": "FrameLayout",
+                                                         "box": [
+                                                          1658,
+                                                          288,
+                                                          1708,
+                                                          342
+                                                         ],
+                                                         "id": "glance_view_id_005",
+                                                         "children": [
+                                                          {
+                                                           "class": "FrameLayout",
+                                                           "box": [
+                                                            1658,
+                                                            288,
+                                                            1708,
+                                                            342
+                                                           ],
+                                                           "children": [
+                                                            {
+                                                             "class": "ImageView",
+                                                             "box": [
+                                                              1658,
+                                                              290,
+                                                              1708,
+                                                              340
+                                                             ],
+                                                             "id": "checkbox_ripple"
+                                                            },
+                                                            {
+                                                             "class": "ImageView",
+                                                             "box": [
+                                                              1658,
+                                                              290,
+                                                              1707,
+                                                              339
+                                                             ],
+                                                             "desc": "Mark as complete",
+                                                             "id": "mark_complete_circle"
+                                                            },
+                                                            {
+                                                             "class": "FrameLayout",
+                                                             "box": [
+                                                              1675,
+                                                              288,
+                                                              1691,
+                                                              342
+                                                             ],
+                                                             "id": "alignment_frame",
+                                                             "children": [
+                                                              {
+                                                               "class": "FrameLayout",
+                                                               "box": [
+                                                                1675,
+                                                                297,
+                                                                1691,
+                                                                333
+                                                               ],
+                                                               "id": "rootView",
+                                                               "children": [
+                                                                {
+                                                                 "class": "TextView",
+                                                                 "box": [
+                                                                  1675,
+                                                                  297,
+                                                                  1691,
+                                                                  333
+                                                                 ],
+                                                                 "id": "glance_view_id_000"
+                                                                }
+                                                               ]
+                                                              }
+                                                             ]
+                                                            }
+                                                           ]
+                                                          }
+                                                         ]
+                                                        }
+                                                       ]
+                                                      }
+                                                     ]
+                                                    },
+                                                    {
+                                                     "class": "FrameLayout",
+                                                     "box": [
+                                                      1630,
+                                                      288,
+                                                      1630,
+                                                      386
+                                                     ],
+                                                     "id": "glance_view_id_002",
+                                                     "visible": false
+                                                    },
+                                                    {
+                                                     "class": "LinearLayout",
+                                                     "box": [
+                                                      1736,
+                                                      288,
+                                                      2202,
+                                                      342
+                                                     ],
+                                                     "id": "glance_view_id_007",
+                                                     "children": [
+                                                      {
+                                                       "class": "LinearLayout",
+                                                       "box": [
+                                                        1736,
+                                                        297,
+                                                        2190,
+                                                        333
+                                                       ],
+                                                       "id": "glance_view_id_008",
+                                                       "children": [
+                                                        {
+                                                         "class": "TextView",
+                                                         "box": [
+                                                          1736,
+                                                          297,
+                                                          2190,
+                                                          333
+                                                         ],
+                                                         "text": "<PRIVATE_2>",
+                                                         "id": "glance_view_id_009"
+                                                        }
+                                                       ]
+                                                      }
+                                                     ]
+                                                    }
+                                                   ]
+                                                  }
+                                                 ]
+                                                }
+                                               ]
+                                              }
+                                             ]
+                                            }
+                                           ]
+                                          }
+                                         ]
+                                        }
+                                       ]
+                                      }
+                                     ]
+                                    }
+                                   ]
+                                  }
+                                 ]
+                                },
+                                {
+                                 "class": "FrameLayout",
+                                 "box": [
+                                  1598,
+                                  664,
+                                  2234,
+                                  696
+                                 ],
+                                 "id": "icon_title_container"
+                                }
+                               ]
+                              },
+                              {
+                               "class": "TextView",
+                               "box": [
+                                326,
+                                696,
+                                644,
+                                1014
+                               ],
+                               "text": "Scanner",
+                               "desc": "Scanner",
+                               "id": "shortcut_icon",
+                               "clickable": true,
+                               "longClickable": true
+                              },
+                              {
+                               "class": "TextView",
+                               "box": [
+                                644,
+                                696,
+                                962,
+                                1014
+                               ],
+                               "text": "Mi Browser",
+                               "desc": "Mi Browser",
+                               "id": "shortcut_icon",
+                               "clickable": true,
+                               "longClickable": true
+                              },
+                              {
+                               "class": "RelativeLayout",
+                               "box": [
+                                962,
+                                696,
+                                1280,
+                                1014
+                               ],
+                               "desc": "Tools Folder",
+                               "clickable": true,
+                               "longClickable": true,
+                               "children": [
+                                {
+                                 "class": "FrameLayout",
+                                 "box": [
+                                  1058,
+                                  792,
+                                  1184,
+                                  918
+                                 ],
+                                 "id": "icon_container",
+                                 "children": [
+                                  {
+                                   "class": "FrameLayout",
+                                   "box": [
+                                    1058,
+                                    792,
+                                    1184,
+                                    918
+                                   ],
+                                   "children": [
+                                    {
+                                     "class": "LauncherIconImageView",
+                                     "box": [
+                                      1058,
+                                      792,
+                                      1184,
+                                      918
+                                     ],
+                                     "desc": "Tools",
+                                     "id": "icon_icon",
+                                     "clickable": true,
+                                     "longClickable": true
+                                    },
+                                    {
+                                     "class": "LauncherIconImageView",
+                                     "box": [
+                                      1058,
+                                      792,
+                                      1184,
+                                      918
+                                     ],
+                                     "id": "cover",
+                                     "clickable": true,
+                                     "longClickable": true
+                                    },
+                                    {
+                                     "class": "LinearLayout",
+                                     "box": [
+                                      1072,
+                                      806,
+                                      1169,
+                                      903
+                                     ],
+                                     "id": "preview_icons_container",
+                                     "children": [
+                                      {
+                                       "class": "ImageView",
+                                       "box": [
+                                        1073,
+                                        806,
+                                        1094,
+                                        827
+                                       ]
+                                      },
+                                      {
+                                       "class": "ImageView",
+                                       "box": [
+                                        1097,
+                                        806,
+                                        1118,
+                                        827
+                                       ]
+                                      },
+                                      {
+                                       "class": "ImageView",
+                                       "box": [
+                                        1122,
+                                        806,
+                                        1143,
+                                        827
+                                       ]
+                                      },
+                                      {
+                                       "class": "ImageView",
+                                       "box": [
+                                        1146,
+                                        806,
+                                        1167,
+                                        827
+                                       ]
+                                      },
+                                      {
+                                       "class": "ImageView",
+                                       "box": [
+                                        1073,
+                                        830,
+                                        1094,
+                                        851
+                                       ]
+                                      },
+                                      {
+                                       "class": "ImageView",
+                                       "box": [
+                                        1097,
+                                        830,
+                                        1118,
+                                        851
+                                       ]
+                                      },
+                                      {
+                                       "class": "ImageView",
+                                       "box": [
+                                        1122,
+                                        830,
+                                        1143,
+                                        851
+                                       ]
+                                      },
+                                      {
+                                       "class": "ImageView",
+                                       "box": [
+                                        1146,
+                                        830,
+                                        1167,
+                                        851
+                                       ]
+                                      },
+                                      {
+                                       "class": "ImageView",
+                                       "box": [
+                                        1073,
+                                        854,
+                                        1094,
+                                        875
+                                       ]
+                                      },
+                                      {
+                                       "class": "ImageView",
+                                       "box": [
+                                        1097,
+                                        854,
+                                        1118,
+                                        875
+                                       ]
+                                      },
+                                      {
+                                       "class": "ImageView",
+                                       "box": [
+                                        1122,
+                                        854,
+                                        1143,
+                                        875
+                                       ]
+                                      },
+                                      {
+                                       "class": "ImageView",
+                                       "box": [
+                                        1146,
+                                        854,
+                                        1167,
+                                        875
+                                       ]
+                                      },
+                                      {
+                                       "class": "ImageView",
+                                       "box": [
+                                        1073,
+                                        878,
+                                        1094,
+                                        899
+                                       ]
+                                      },
+                                      {
+                                       "class": "ImageView",
+                                       "box": [
+                                        1097,
+                                        878,
+                                        1118,
+                                        899
+                                       ]
+                                      },
+                                      {
+                                       "class": "ImageView",
+                                       "box": [
+                                        1122,
+                                        878,
+                                        1143,
+                                        899
+                                       ]
+                                      },
+                                      {
+                                       "class": "ImageView",
+                                       "box": [
+                                        1146,
+                                        878,
+                                        1167,
+                                        899
+                                       ]
+                                      }
+                                     ]
+                                    }
+                                   ]
+                                  }
+                                 ]
+                                },
+                                {
+                                 "class": "FrameLayout",
+                                 "box": [
+                                  962,
+                                  918,
+                                  1280,
+                                  964
+                                 ],
+                                 "id": "icon_title_container",
+                                 "children": [
+                                  {
+                                   "class": "TextView",
+                                   "box": [
+                                    962,
+                                    926,
+                                    1280,
+                                    964
+                                   ],
+                                   "text": "Tools",
+                                   "id": "icon_title"
+                                  }
+                                 ]
+                                }
+                               ]
+                              },
+                              {
+                               "class": "TextView",
+                               "box": [
+                                1280,
+                                696,
+                                1598,
+                                1014
+                               ],
+                               "text": "Gallery",
+                               "desc": "Gallery",
+                               "id": "shortcut_icon",
+                               "clickable": true,
+                               "longClickable": true
+                              }
+                             ]
+                            }
+                           ]
+                          },
+                          {
+                           "class": "SeekBar",
+                           "box": [
+                            0,
+                            1335,
+                            2560,
+                            1398
+                           ],
+                           "desc": "Page 1. Total pages: 5",
+                           "scrollable": true,
+                           "scrollActions": [
+                            "backward",
+                            "forward"
+                           ],
+                           "children": [
+                            {
+                             "class": "ViewGroup",
+                             "box": [
+                              0,
+                              1344,
+                              2560,
+                              1398
+                             ],
+                             "children": [
+                              {
+                               "class": "ImageView",
+                               "box": [
+                                1195,
+                                1344,
+                                1229,
+                                1358
+                               ],
+                               "desc": "1 screen",
+                               "clickable": true,
+                               "selected": true
+                              },
+                              {
+                               "class": "ImageView",
+                               "box": [
+                                1229,
+                                1344,
+                                1263,
+                                1358
+                               ],
+                               "desc": "2 screen",
+                               "clickable": true
+                              },
+                              {
+                               "class": "ImageView",
+                               "box": [
+                                1263,
+                                1344,
+                                1297,
+                                1358
+                               ],
+                               "desc": "3 screen",
+                               "clickable": true
+                              },
+                              {
+                               "class": "ImageView",
+                               "box": [
+                                1297,
+                                1344,
+                                1331,
+                                1358
+                               ],
+                               "desc": "4 screen",
+                               "clickable": true
+                              },
+                              {
+                               "class": "ImageView",
+                               "box": [
+                                1331,
+                                1344,
+                                1365,
+                                1358
+                               ],
+                               "desc": "5 screen",
+                               "clickable": true
+                              }
+                             ]
+                            },
+                            {
+                             "class": "ImageView",
+                             "box": [
+                              1263,
+                              1344,
+                              1296,
+                              1375
+                             ],
+                             "desc": "Open App drawer",
+                             "visible": false
+                            }
+                           ]
+                          }
+                         ]
+                        }
+                       ]
+                      },
+                      {
+                       "class": "FrameLayout",
+                       "box": [
+                        0,
+                        0,
+                        2560,
+                        1600
+                       ]
+                      },
+                      {
+                       "class": "FrameLayout",
+                       "box": [
+                        0,
+                        0,
+                        2560,
+                        208
+                       ],
+                       "id": "edit_mode_menu_on_top"
+                      }
+                     ]
+                    },
+                    {
+                     "class": "FrameLayout",
+                     "box": [
+                      0,
+                      0,
+                      1,
+                      1600
+                     ],
+                     "id": "default_position_bar",
+                     "children": [
+                      {
+                       "class": "FrameLayout",
+                       "box": [
+                        0,
+                        60,
+                        1,
+                        1600
+                       ],
+                       "id": "default_position"
+                      }
+                     ]
+                    },
+                    {
+                     "class": "FrameLayout",
+                     "box": [
+                      0,
+                      0,
+                      2560,
+                      549
+                     ],
+                     "id": "drop_target_bar",
+                     "children": [
+                      {
+                       "class": "FrameLayout",
+                       "box": [
+                        0,
+                        0,
+                        2560,
+                        238
+                       ],
+                       "id": "target_container"
+                      }
+                     ]
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "class": "FrameLayout",
+             "box": [
+              0,
+              1398,
+              2560,
+              1600
+             ],
+             "id": "inline_dock_container",
+             "children": [
+              {
+               "class": "FrameLayout",
+               "box": [
+                0,
+                1398,
+                2560,
+                1568
+               ],
+               "id": "hotseat_list",
+               "children": [
+                {
+                 "class": "RecyclerView",
+                 "box": [
+                  2,
+                  1398,
+                  2558,
+                  1566
+                 ],
+                 "id": "hotseat_content_list",
+                 "children": [
+                  {
+                   "class": "FrameLayout",
+                   "box": [
+                    749,
+                    1398,
+                    897,
+                    1566
+                   ],
+                   "children": [
+                    {
+                     "class": "TextView",
+                     "box": [
+                      749,
+                      1398,
+                      897,
+                      1566
+                     ],
+                     "text": "Chrome",
+                     "desc": "Chrome",
+                     "id": "shortcut_icon",
+                     "clickable": true,
+                     "longClickable": true
+                    }
+                   ]
+                  },
+                  {
+                   "class": "FrameLayout",
+                   "box": [
+                    897,
+                    1398,
+                    1045,
+                    1566
+                   ],
+                   "children": [
+                    {
+                     "class": "TextView",
+                     "box": [
+                      897,
+                      1398,
+                      1045,
+                      1566
+                     ],
+                     "text": "Messages",
+                     "desc": "Messages, <PRIVATE_3>",
+                     "id": "shortcut_icon",
+                     "clickable": true,
+                     "longClickable": true
+                    }
+                   ]
+                  },
+                  {
+                   "class": "FrameLayout",
+                   "box": [
+                    1045,
+                    1398,
+                    1193,
+                    1566
+                   ],
+                   "children": [
+                    {
+                     "class": "TextView",
+                     "box": [
+                      1045,
+                      1398,
+                      1193,
+                      1566
+                     ],
+                     "text": "Camera",
+                     "desc": "Camera",
+                     "id": "shortcut_icon",
+                     "clickable": true,
+                     "longClickable": true
+                    }
+                   ]
+                  },
+                  {
+                   "class": "FrameLayout",
+                   "box": [
+                    1193,
+                    1398,
+                    1341,
+                    1566
+                   ],
+                   "children": [
+                    {
+                     "class": "TextView",
+                     "box": [
+                      1193,
+                      1398,
+                      1341,
+                      1566
+                     ],
+                     "text": "Phone",
+                     "desc": "Phone",
+                     "id": "shortcut_icon",
+                     "clickable": true,
+                     "longClickable": true
+                    }
+                   ]
+                  },
+                  {
+                   "class": "FrameLayout",
+                   "box": [
+                    1341,
+                    1398,
+                    1368,
+                    1566
+                   ],
+                   "children": [
+                    {
+                     "class": "View",
+                     "box": [
+                      1352,
+                      1431,
+                      1357,
+                      1533
+                     ]
+                    }
+                   ]
+                  },
+                  {
+                   "class": "FrameLayout",
+                   "box": [
+                    1368,
+                    1398,
+                    1516,
+                    1566
+                   ],
+                   "children": [
+                    {
+                     "class": "TextView",
+                     "box": [
+                      1368,
+                      1398,
+                      1516,
+                      1566
+                     ],
+                     "text": "YouTube",
+                     "desc": "YouTube",
+                     "id": "shortcut_icon",
+                     "clickable": true,
+                     "longClickable": true
+                    }
+                   ]
+                  },
+                  {
+                   "class": "FrameLayout",
+                   "box": [
+                    1516,
+                    1398,
+                    1664,
+                    1566
+                   ],
+                   "children": [
+                    {
+                     "class": "TextView",
+                     "box": [
+                      1516,
+                      1398,
+                      1664,
+                      1566
+                     ],
+                     "text": "Settings",
+                     "desc": "Settings",
+                     "id": "shortcut_icon",
+                     "clickable": true,
+                     "longClickable": true
+                    }
+                   ]
+                  },
+                  {
+                   "class": "FrameLayout",
+                   "box": [
+                    1664,
+                    1398,
+                    1812,
+                    1566
+                   ],
+                   "children": [
+                    {
+                     "class": "TextView",
+                     "box": [
+                      1664,
+                      1398,
+                      1812,
+                      1566
+                     ],
+                     "text": "Calendar",
+                     "desc": "Calendar",
+                     "clickable": true,
+                     "longClickable": true
+                    }
+                   ]
+                  }
+                 ]
+                },
+                {
+                 "class": "FrameLayout",
+                 "box": [
+                  736,
+                  1398,
+                  1823,
+                  1566
+                 ],
+                 "id": "hotseat_background"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "elements": [],
+  "system_windows_removed": 1
+ }
+}

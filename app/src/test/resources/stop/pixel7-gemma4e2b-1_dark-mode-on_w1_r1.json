@@ -1,0 +1,44 @@
+{
+ "source": "pixel7-gemma4e2b-1/dark-mode-on_w1_r1.jsonl",
+ "limit": 15,
+ "first": "4fdc36ceaa3cdb32",
+ "steps": [
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "open_app Settings",
+   "wait": false,
+   "before": "4fdc36ceaa3cdb32",
+   "after": "a22057884c3f2baa"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [11]",
+   "wait": false,
+   "before": "a22057884c3f2baa",
+   "after": "5a47e126a3d1a43f"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [13]",
+   "wait": false,
+   "before": "5a47e126a3d1a43f",
+   "after": "5a47e126a3d1a43f"
+  },
+  {
+   "outcome": "failed",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [14]",
+   "wait": false,
+   "before": "5a47e126a3d1a43f",
+   "after": "5a47e126a3d1a43f"
+  }
+ ],
+ "expected": null
+}

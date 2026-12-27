@@ -1,0 +1,47 @@
+{
+ "source": "pixel7-gemma4e2b-1/auto-brightness-on_w1_r1.jsonl",
+ "limit": 15,
+ "first": "4fdc36ceaa3cdb32",
+ "steps": [
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "open_quick_settings",
+   "wait": false,
+   "before": "4fdc36ceaa3cdb32",
+   "after": "15ff8fe033caabaa"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [8]",
+   "wait": false,
+   "before": "15ff8fe033caabaa",
+   "after": "15ff8fe033caabaa"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [8]",
+   "wait": false,
+   "before": "15ff8fe033caabaa",
+   "after": "15ff8fe033caabaa"
+  },
+  {
+   "outcome": "failed",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [8]",
+   "wait": false,
+   "before": "15ff8fe033caabaa",
+   "after": "15ff8fe033caabaa"
+  }
+ ],
+ "expected": {
+  "step": 4,
+  "kind": "repeat"
+ }
+}

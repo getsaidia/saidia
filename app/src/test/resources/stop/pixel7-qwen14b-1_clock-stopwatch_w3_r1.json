@@ -1,0 +1,17 @@
+{
+ "source": "pixel7-qwen14b-1/clock-stopwatch_w3_r1.jsonl",
+ "limit": 12,
+ "first": "27aae683afb8c511",
+ "steps": [
+  {
+   "outcome": "failed",
+   "kind": "action",
+   "by": "model",
+   "key": "open_app Stopwatch",
+   "wait": false,
+   "before": "27aae683afb8c511",
+   "after": "27aae683afb8c511"
+  }
+ ],
+ "expected": null
+}

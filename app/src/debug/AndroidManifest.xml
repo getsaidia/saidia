@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The test recorder keeps recording with the screen off (TestTake). -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <application>
+        <!-- The one-off test build's recorder: not exported, never in a release. -->
+        <activity
+            android:name=".debug.TestTakesActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="com.matthias.valet.debug.TEST_TAKES" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <!--
+            Debug and bench builds only (bench shares this file, see app/build.gradle.kts): lets the laptop's comparison runner (tools/compare.py, valet path
+            "app") start, answer, stop and read a task through the app's own task path, as the
+            person would from Home. Guarded by the DUMP permission, which only adb's shell and the
+            system hold, so no app on the phone can send it. Release builds don't have it.
+        -->
+        <receiver
+            android:name=".debug.TestTasks"
+            android:exported="true"
+            android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="com.matthias.valet.debug.RUN" />
+                <action android:name="com.matthias.valet.debug.ANSWER" />
+                <action android:name="com.matthias.valet.debug.STOP" />
+                <action android:name="com.matthias.valet.debug.SHOW" />
+                <action android:name="com.matthias.valet.debug.STATUS" />
+                <action android:name="com.matthias.valet.debug.LINK_TEST" />
+                <action android:name="com.matthias.valet.debug.LINK_RESTORE" />
+                <action android:name="com.matthias.valet.debug.LINK_CHECK" />
+                <action android:name="com.matthias.valet.debug.TEST_NOTES" />
+                <action android:name="com.matthias.valet.debug.VOLUME" />
+                <action android:name="com.matthias.valet.debug.WAKE" />
+                <action android:name="com.matthias.valet.debug.WAKE_FILE" />
+                <action android:name="com.matthias.valet.debug.WAKE_RECORD" />
+                <action android:name="com.matthias.valet.debug.DUMP_SCREEN" />
+                <action android:name="com.matthias.valet.debug.OPT_IN" />
+                <action android:name="com.matthias.valet.debug.SEND_RUN" />
+                <action android:name="com.matthias.valet.debug.FORGET_RUN" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

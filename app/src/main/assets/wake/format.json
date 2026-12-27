@@ -1,0 +1,16 @@
+{
+  "mel_model": "melspectrogram.onnx",
+  "embedding_model": "embedding_model.onnx",
+  "classifier_model": "hey_felix_v6e.onnx",
+  "mel_context_samples": 480,
+  "mel_bins": 32,
+  "mel_scale": 0.1,
+  "mel_offset": 2,
+  "embedding_window": 76,
+  "embedding_step": 8,
+  "classifier_window": 16,
+  "threshold": 0.0485,
+  "trigger_frames": 1,
+  "holdoff_ms": 1500,
+  "runtime": "xnnpack"
+}

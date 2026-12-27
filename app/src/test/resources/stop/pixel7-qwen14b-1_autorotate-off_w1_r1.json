@@ -1,0 +1,26 @@
+{
+ "source": "pixel7-qwen14b-1/autorotate-off_w1_r1.jsonl",
+ "limit": 15,
+ "first": "4fdc36ceaa3cdb32",
+ "steps": [
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "open_quick_settings",
+   "wait": false,
+   "before": "4fdc36ceaa3cdb32",
+   "after": "4228f8346dc3d39d"
+  },
+  {
+   "outcome": "failed",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [19]",
+   "wait": false,
+   "before": "4228f8346dc3d39d",
+   "after": "4228f8346dc3d39d"
+  }
+ ],
+ "expected": null
+}

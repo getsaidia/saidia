@@ -1,0 +1,146 @@
+{
+ "source": "pixel7-qwen14b-1/autorotate-off_w2_r1.jsonl",
+ "limit": 15,
+ "first": "13bdc6d45494ec0c",
+ "steps": [
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "open_quick_settings",
+   "wait": false,
+   "before": "13bdc6d45494ec0c",
+   "after": "51d29c72adba967d"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [31]",
+   "wait": false,
+   "before": "51d29c72adba967d",
+   "after": "a22057884c3f2baa"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [11]",
+   "wait": false,
+   "before": "a22057884c3f2baa",
+   "after": "c1dd1932cfa61896"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [2]",
+   "wait": false,
+   "before": "c1dd1932cfa61896",
+   "after": "c1dd1932cfa61896"
+  },
+  {
+   "outcome": "failed",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [1]",
+   "wait": false,
+   "before": "c1dd1932cfa61896",
+   "after": "c1dd1932cfa61896"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll down",
+   "wait": false,
+   "before": "c1dd1932cfa61896",
+   "after": "c1dd1932cfa61896"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll down",
+   "wait": false,
+   "before": "c1dd1932cfa61896",
+   "after": "c1dd1932cfa61896"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [14]",
+   "wait": false,
+   "before": "c1dd1932cfa61896",
+   "after": "896bdaf15942d38a"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [6]",
+   "wait": false,
+   "before": "896bdaf15942d38a",
+   "after": "896bdaf15942d38a"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [10]",
+   "wait": false,
+   "before": "896bdaf15942d38a",
+   "after": "896bdaf15942d38a"
+  },
+  {
+   "outcome": "failed",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [1]",
+   "wait": false,
+   "before": "896bdaf15942d38a",
+   "after": "896bdaf15942d38a"
+  },
+  {
+   "outcome": "failed",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [15]",
+   "wait": false,
+   "before": "896bdaf15942d38a",
+   "after": "cc2e53a8725ab675"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "open_quick_settings",
+   "wait": false,
+   "before": "cc2e53a8725ab675",
+   "after": "4228f8346dc3d39d"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [27]",
+   "wait": false,
+   "before": "4228f8346dc3d39d",
+   "after": "a22057884c3f2baa"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "scroll down",
+   "wait": false,
+   "before": "a22057884c3f2baa",
+   "after": "aa3a17f6eb39ab22"
+  }
+ ],
+ "expected": {
+  "step": 6,
+  "kind": "stalled"
+ }
+}

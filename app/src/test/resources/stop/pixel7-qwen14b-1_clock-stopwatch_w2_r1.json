@@ -1,0 +1,35 @@
+{
+ "source": "pixel7-qwen14b-1/clock-stopwatch_w2_r1.jsonl",
+ "limit": 12,
+ "first": "27aae683afb8c511",
+ "steps": [
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "open_app Clock",
+   "wait": false,
+   "before": "27aae683afb8c511",
+   "after": "4a867f2002eeb3ff"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [12]",
+   "wait": false,
+   "before": "4a867f2002eeb3ff",
+   "after": "8076158bb37a0f26"
+  },
+  {
+   "outcome": "failed",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [2]",
+   "wait": false,
+   "before": "8076158bb37a0f26",
+   "after": "6d4a2f0029b4ef28"
+  }
+ ],
+ "expected": null
+}

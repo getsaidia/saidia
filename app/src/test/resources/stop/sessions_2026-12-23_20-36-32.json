@@ -1,0 +1,44 @@
+{
+ "source": "sessions/2026-12-23_20-36-32.jsonl",
+ "limit": 30,
+ "first": "3b52f27cdbc079b2",
+ "steps": [
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "home",
+   "wait": false,
+   "before": "3b52f27cdbc079b2",
+   "after": "d6aace8885d7e57d"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "open_app Slack",
+   "wait": false,
+   "before": "d6aace8885d7e57d",
+   "after": "0a72a3d0f064646b"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [2]",
+   "wait": false,
+   "before": "0a72a3d0f064646b",
+   "after": "3516eb89f66cb1e1"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [1]",
+   "wait": false,
+   "before": "3516eb89f66cb1e1",
+   "after": "eb2514e625cd02ec"
+  }
+ ],
+ "expected": null
+}

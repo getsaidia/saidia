@@ -1,0 +1,53 @@
+{
+ "source": "pixel7-qwen14b-1/clock-timer-5min_w1_r1.jsonl",
+ "limit": 15,
+ "first": "27aae683afb8c511",
+ "steps": [
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "open_app Clock",
+   "wait": false,
+   "before": "27aae683afb8c511",
+   "after": "6d4a2f0029b4ef28"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [7]",
+   "wait": false,
+   "before": "6d4a2f0029b4ef28",
+   "after": "aa480f94f81b1ffa"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [6]",
+   "wait": false,
+   "before": "aa480f94f81b1ffa",
+   "after": "c9da30e8d7c4acc6"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [9]",
+   "wait": false,
+   "before": "c9da30e8d7c4acc6",
+   "after": "2d16765823609dae"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "done",
+   "by": "model",
+   "key": "done",
+   "wait": false,
+   "before": "2d16765823609dae",
+   "after": "2d16765823609dae"
+  }
+ ],
+ "expected": null
+}

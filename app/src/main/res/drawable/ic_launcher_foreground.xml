@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Saidia launcher mark A: a phone whose screen is an open door. Foreground layer; background is @color/ic_launcher_background (#8AC8B5). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.8" android:scaleY="0.8">
+        <path android:fillColor="#1D6B57" android:pathData="M43,21 H65 A10,10 0 0 1 75,31 V77 A10,10 0 0 1 65,87 H43 A10,10 0 0 1 33,77 V31 A10,10 0 0 1 43,21 Z"/>
+        <path android:fillColor="#F2B866" android:pathData="M42,28 H66 A4,4 0 0 1 70,32 V78 A4,4 0 0 1 66,82 H42 A4,4 0 0 1 38,78 V32 A4,4 0 0 1 42,28 Z"/>
+        <path android:fillColor="#14503F" android:pathData="M70,28 L58,33 L58,77 L70,82 Z"/>
+        <path android:fillColor="#8AC8B5" android:pathData="M59.2,56 A1.8,1.8 0 1 0 62.8,56 A1.8,1.8 0 1 0 59.2,56 Z"/>
+        <path android:fillColor="#8AC8B5" android:pathData="M49,23.6 H59 A1,1 0 0 1 60,24.6 V24.6 A1,1 0 0 1 59,25.6 H49 A1,1 0 0 1 48,24.6 V24.6 A1,1 0 0 1 49,23.6 Z"/>
+    </group>
+</vector>

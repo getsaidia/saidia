@@ -1,0 +1,21 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.kotlin/
+
+# Recorded play-model sessions: they contain whatever was on screen
+sessions/
+__pycache__/
+# Editor swap files
+*.swp
+# Replay steps, labels and runs: they contain screen text too
+evals/
+
+# Secrets: Wrangler's local variables, signing keys
+.dev.vars
+*.jks
+*.keystore

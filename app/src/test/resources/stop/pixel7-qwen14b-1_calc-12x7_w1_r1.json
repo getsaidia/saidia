@@ -1,0 +1,146 @@
+{
+ "source": "pixel7-qwen14b-1/calc-12x7_w1_r1.jsonl",
+ "limit": 15,
+ "first": "27aae683afb8c511",
+ "steps": [
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "open_app Calculator",
+   "wait": false,
+   "before": "27aae683afb8c511",
+   "after": "d34c447507dc1c71"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [21]",
+   "wait": false,
+   "before": "d34c447507dc1c71",
+   "after": "e2d8450c01a38bda"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [13]",
+   "wait": false,
+   "before": "e2d8450c01a38bda",
+   "after": "e2d8450c01a38bda"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [24]",
+   "wait": false,
+   "before": "e2d8450c01a38bda",
+   "after": "87ebd08abc47a765"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [21]",
+   "wait": false,
+   "before": "87ebd08abc47a765",
+   "after": "8ec760592b6e3082"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [28]",
+   "wait": false,
+   "before": "8ec760592b6e3082",
+   "after": "ecb7ff71384063af"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [12]",
+   "wait": false,
+   "before": "ecb7ff71384063af",
+   "after": "e2d8450c01a38bda"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [21]",
+   "wait": false,
+   "before": "e2d8450c01a38bda",
+   "after": "e2d8450c01a38bda"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [16]",
+   "wait": false,
+   "before": "e2d8450c01a38bda",
+   "after": "1096a7d65a04daed"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [21]",
+   "wait": false,
+   "before": "1096a7d65a04daed",
+   "after": "a06446e0c4646908"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [21]",
+   "wait": false,
+   "before": "a06446e0c4646908",
+   "after": "a06446e0c4646908"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [24]",
+   "wait": false,
+   "before": "a06446e0c4646908",
+   "after": "df8e9bf1d85a0308"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [21]",
+   "wait": false,
+   "before": "df8e9bf1d85a0308",
+   "after": "ba8905c52f8093ca"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [21]",
+   "wait": false,
+   "before": "ba8905c52f8093ca",
+   "after": "ba8905c52f8093ca"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [21]",
+   "wait": false,
+   "before": "ba8905c52f8093ca",
+   "after": "ba8905c52f8093ca"
+  }
+ ],
+ "expected": {
+  "step": 15,
+  "kind": "step_limit"
+ }
+}

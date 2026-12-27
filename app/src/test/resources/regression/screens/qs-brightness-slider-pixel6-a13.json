@@ -1,0 +1,1439 @@
+{
+ "name": "qs-brightness-slider-pixel6-a13",
+ "note": "Quick Settings' brightness control must be a slider, so set_value can use it (audit bug 1; fixed by 05e711d)",
+ "source": "2026-12-24_05-29-23.jsonl step 2",
+ "writer": "2026-12-24",
+ "expect": [
+  "slider \"Display brightness\""
+ ],
+ "reject": [
+  "text \"Display brightness\""
+ ],
+ "raw": {
+  "writer": "2026-12-24",
+  "screen": [
+   0,
+   0,
+   1080,
+   2400
+  ],
+  "apps": {
+   "com.android.systemui": "System UI"
+  },
+  "windows": [
+   {
+    "title": null,
+    "kind": "System",
+    "package": "com.android.systemui",
+    "box": [
+     0,
+     0,
+     1080,
+     2400
+    ],
+    "focused": true,
+    "root": {
+     "class": "FrameLayout",
+     "box": [
+      0,
+      0,
+      1080,
+      2400
+     ],
+     "children": [
+      {
+       "class": "View",
+       "box": [
+        0,
+        0,
+        1080,
+        2400
+       ],
+       "id": "scrim_behind",
+       "clickable": true
+      },
+      {
+       "class": "View",
+       "box": [
+        0,
+        0,
+        1080,
+        2400
+       ],
+       "id": "scrim_notifications"
+      },
+      {
+       "class": "View",
+       "box": [
+        0,
+        0,
+        1080,
+        2400
+       ],
+       "id": "light_reveal_scrim"
+      },
+      {
+       "class": "View",
+       "box": [
+        0,
+        0,
+        1080,
+        2400
+       ],
+       "id": "scrim_in_front"
+      },
+      {
+       "class": "FrameLayout",
+       "box": [
+        0,
+        0,
+        1080,
+        2400
+       ],
+       "id": "notification_panel",
+       "children": [
+        {
+         "class": "View",
+         "box": [
+          0,
+          0,
+          1080,
+          2400
+         ],
+         "id": "keyguard_long_press"
+        },
+        {
+         "class": "FrameLayout",
+         "box": [
+          0,
+          0,
+          1080,
+          2400
+         ],
+         "id": "preview_container"
+        },
+        {
+         "class": "ViewGroup",
+         "box": [
+          0,
+          0,
+          1080,
+          2400
+         ],
+         "id": "notification_container_parent",
+         "children": [
+          {
+           "class": "FrameLayout",
+           "box": [
+            0,
+            0,
+            1080,
+            2400
+           ]
+          },
+          {
+           "class": "FrameLayout",
+           "box": [
+            0,
+            0,
+            1080,
+            2400
+           ],
+           "id": "qs_frame",
+           "children": [
+            {
+             "class": "FrameLayout",
+             "box": [
+              0,
+              0,
+              1080,
+              2400
+             ],
+             "id": "quick_settings_container",
+             "children": [
+              {
+               "class": "ScrollView",
+               "box": [
+                42,
+                0,
+                1038,
+                1733
+               ],
+               "id": "expanded_qs_scroll_view",
+               "children": [
+                {
+                 "class": "LinearLayout",
+                 "box": [
+                  42,
+                  126,
+                  1038,
+                  1733
+                 ],
+                 "id": "quick_settings_panel",
+                 "expansion": "expanded",
+                 "children": [
+                  {
+                   "class": "FrameLayout",
+                   "box": [
+                    42,
+                    357,
+                    1038,
+                    483
+                   ],
+                   "desc": "Display brightness",
+                   "id": "brightness_slider",
+                   "children": [
+                    {
+                     "class": "SeekBar",
+                     "box": [
+                      42,
+                      357,
+                      1038,
+                      483
+                     ],
+                     "text": "Display brightness",
+                     "id": "slider",
+                     "state": "83%",
+                     "range": {
+                      "current": 54287,
+                      "min": 0,
+                      "max": 65535,
+                      "percent": false
+                     }
+                    }
+                   ]
+                  },
+                  {
+                   "class": "ViewPager",
+                   "box": [
+                    42,
+                    525,
+                    1038,
+                    1428
+                   ],
+                   "id": "qs_pager",
+                   "scrollable": true,
+                   "scrollActions": [
+                    "forward"
+                   ],
+                   "children": [
+                    {
+                     "class": "ViewGroup",
+                     "box": [
+                      42,
+                      525,
+                      986,
+                      1428
+                     ],
+                     "id": "tile_page",
+                     "selected": true,
+                     "rows": 8,
+                     "columns": 1,
+                     "children": [
+                      {
+                       "class": "Switch",
+                       "box": [
+                        42,
+                        525,
+                        435,
+                        735
+                       ],
+                       "text": "On",
+                       "desc": "Internet,AndroidWifi",
+                       "clickable": true,
+                       "longClickable": true,
+                       "checkable": true,
+                       "checked": true,
+                       "state": "On, Wifi signal full.",
+                       "row": 0,
+                       "column": 0,
+                       "children": [
+                        {
+                         "class": "LinearLayout",
+                         "box": [
+                          42,
+                          579,
+                          60,
+                          681
+                         ],
+                         "selected": true,
+                         "children": [
+                          {
+                           "class": "TextView",
+                           "box": [
+                            42,
+                            630,
+                            60,
+                            681
+                           ],
+                           "text": "AndroidWifi",
+                           "id": "app_label",
+                           "selected": true
+                          }
+                         ]
+                        }
+                       ]
+                      },
+                      {
+                       "class": "Switch",
+                       "box": [
+                        456,
+                        525,
+                        943,
+                        735
+                       ],
+                       "text": "On",
+                       "desc": "Bluetooth.",
+                       "clickable": true,
+                       "longClickable": true,
+                       "checkable": true,
+                       "checked": true,
+                       "state": "On, Not connected.",
+                       "row": 1,
+                       "column": 0,
+                       "children": [
+                        {
+                         "class": "LinearLayout",
+                         "box": [
+                          42,
+                          579,
+                          155,
+                          681
+                         ],
+                         "selected": true,
+                         "children": [
+                          {
+                           "class": "TextView",
+                           "box": [
+                            42,
+                            579,
+                            57,
+                            630
+                           ],
+                           "text": "Bluetooth",
+                           "id": "tile_label",
+                           "selected": true
+                          },
+                          {
+                           "class": "TextView",
+                           "box": [
+                            42,
+                            630,
+                            155,
+                            681
+                           ],
+                           "text": "On",
+                           "id": "app_label",
+                           "selected": true
+                          }
+                         ]
+                        }
+                       ]
+                      },
+                      {
+                       "class": "Switch",
+                       "box": [
+                        42,
+                        756,
+                        435,
+                        966
+                       ],
+                       "text": "Off",
+                       "desc": "Flashlight",
+                       "clickable": true,
+                       "checkable": true,
+                       "state": "Off",
+                       "row": 2,
+                       "column": 0
+                      },
+                      {
+                       "class": "Switch",
+                       "box": [
+                        456,
+                        756,
+                        943,
+                        966
+                       ],
+                       "text": "Off",
+                       "desc": "Do Not Disturb.",
+                       "clickable": true,
+                       "longClickable": true,
+                       "checkable": true,
+                       "state": "Off",
+                       "row": 3,
+                       "column": 0
+                      },
+                      {
+                       "class": "LinearLayout",
+                       "box": [
+                        42,
+                        987,
+                        435,
+                        1197
+                       ],
+                       "desc": "Alarm, No alarm set",
+                       "clickable": true,
+                       "state": "",
+                       "row": 4,
+                       "column": 0
+                      },
+                      {
+                       "class": "Switch",
+                       "box": [
+                        456,
+                        987,
+                        943,
+                        1197
+                       ],
+                       "text": "Off",
+                       "desc": "Airplane mode",
+                       "clickable": true,
+                       "longClickable": true,
+                       "checkable": true,
+                       "state": "Off",
+                       "row": 5,
+                       "column": 0
+                      }
+                     ]
+                    },
+                    {
+                     "class": "ViewGroup",
+                     "box": [
+                      42,
+                      525,
+                      542,
+                      1428
+                     ],
+                     "id": "tile_page",
+                     "rows": 8,
+                     "columns": 1,
+                     "children": [
+                      {
+                       "class": "LinearLayout",
+                       "box": [
+                        42,
+                        525,
+                        499,
+                        735
+                       ],
+                       "desc": "Battery Saver",
+                       "longClickable": true,
+                       "state": "Unavailable",
+                       "row": 1,
+                       "column": 0,
+                       "children": [
+                        {
+                         "class": "ViewGroup",
+                         "box": [
+                          54,
+                          603,
+                          107,
+                          656
+                         ],
+                         "children": [
+                          {
+                           "class": "ImageView",
+                           "box": [
+                            54,
+                            603,
+                            107,
+                            656
+                           ],
+                           "id": "icon"
+                          }
+                         ]
+                        },
+                        {
+                         "class": "LinearLayout",
+                         "box": [
+                          133,
+                          579,
+                          441,
+                          681
+                         ],
+                         "children": [
+                          {
+                           "class": "TextView",
+                           "box": [
+                            133,
+                            579,
+                            441,
+                            630
+                           ],
+                           "text": "Battery Saver",
+                           "id": "tile_label"
+                          },
+                          {
+                           "class": "TextView",
+                           "box": [
+                            133,
+                            630,
+                            441,
+                            681
+                           ],
+                           "text": "Unavailable",
+                           "id": "app_label"
+                          }
+                         ]
+                        },
+                        {
+                         "class": "FrameLayout",
+                         "box": [
+                          467,
+                          630,
+                          467,
+                          630
+                         ],
+                         "visible": false
+                        }
+                       ]
+                      },
+                      {
+                       "class": "Switch",
+                       "box": [
+                        42,
+                        756,
+                        499,
+                        966
+                       ],
+                       "text": "Off",
+                       "desc": "Screen record, Start",
+                       "clickable": true,
+                       "checkable": true,
+                       "state": "Off",
+                       "row": 3,
+                       "column": 0,
+                       "children": [
+                        {
+                         "class": "ViewGroup",
+                         "box": [
+                          54,
+                          834,
+                          107,
+                          887
+                         ],
+                         "children": [
+                          {
+                           "class": "ImageView",
+                           "box": [
+                            54,
+                            834,
+                            107,
+                            887
+                           ],
+                           "id": "icon"
+                          }
+                         ]
+                        },
+                        {
+                         "class": "LinearLayout",
+                         "box": [
+                          133,
+                          810,
+                          388,
+                          912
+                         ],
+                         "children": [
+                          {
+                           "class": "TextView",
+                           "box": [
+                            133,
+                            810,
+                            388,
+                            861
+                           ],
+                           "text": "Screen record",
+                           "id": "tile_label"
+                          },
+                          {
+                           "class": "TextView",
+                           "box": [
+                            133,
+                            861,
+                            388,
+                            912
+                           ],
+                           "text": "Start",
+                           "id": "app_label"
+                          }
+                         ]
+                        },
+                        {
+                         "class": "FrameLayout",
+                         "box": [
+                          414,
+                          834,
+                          467,
+                          887
+                         ],
+                         "children": [
+                          {
+                           "class": "ImageView",
+                           "box": [
+                            414,
+                            834,
+                            467,
+                            887
+                           ],
+                           "id": "chevron"
+                          }
+                         ]
+                        }
+                       ]
+                      },
+                      {
+                       "class": "Switch",
+                       "box": [
+                        42,
+                        987,
+                        499,
+                        1197
+                       ],
+                       "text": "On",
+                       "desc": "Mic access",
+                       "clickable": true,
+                       "longClickable": true,
+                       "checkable": true,
+                       "checked": true,
+                       "state": "On",
+                       "row": 5,
+                       "column": 0,
+                       "children": [
+                        {
+                         "class": "ViewGroup",
+                         "box": [
+                          54,
+                          1065,
+                          107,
+                          1118
+                         ],
+                         "children": [
+                          {
+                           "class": "ImageView",
+                           "box": [
+                            54,
+                            1065,
+                            107,
+                            1118
+                           ],
+                           "id": "icon"
+                          }
+                         ]
+                        },
+                        {
+                         "class": "LinearLayout",
+                         "box": [
+                          133,
+                          1041,
+                          441,
+                          1143
+                         ],
+                         "children": [
+                          {
+                           "class": "TextView",
+                           "box": [
+                            133,
+                            1041,
+                            441,
+                            1092
+                           ],
+                           "text": "Mic access",
+                           "id": "tile_label"
+                          },
+                          {
+                           "class": "TextView",
+                           "box": [
+                            133,
+                            1092,
+                            441,
+                            1143
+                           ],
+                           "text": "Available",
+                           "id": "app_label"
+                          }
+                         ]
+                        },
+                        {
+                         "class": "FrameLayout",
+                         "box": [
+                          467,
+                          1092,
+                          467,
+                          1092
+                         ],
+                         "visible": false
+                        }
+                       ]
+                      },
+                      {
+                       "class": "LinearLayout",
+                       "box": [
+                        42,
+                        1218,
+                        499,
+                        1428
+                       ],
+                       "clickable": true,
+                       "longClickable": true,
+                       "state": "",
+                       "row": 7,
+                       "column": 0,
+                       "children": [
+                        {
+                         "class": "ViewGroup",
+                         "box": [
+                          54,
+                          1296,
+                          107,
+                          1349
+                         ],
+                         "children": [
+                          {
+                           "class": "ImageView",
+                           "box": [
+                            54,
+                            1296,
+                            107,
+                            1349
+                           ],
+                           "id": "icon"
+                          }
+                         ]
+                        },
+                        {
+                         "class": "LinearLayout",
+                         "box": [
+                          133,
+                          1272,
+                          388,
+                          1374
+                         ],
+                         "children": [
+                          {
+                           "class": "TextView",
+                           "box": [
+                            133,
+                            1272,
+                            388,
+                            1323
+                           ],
+                           "text": "Dump SysUI Heap",
+                           "id": "tile_label"
+                          },
+                          {
+                           "class": "TextView",
+                           "box": [
+                            133,
+                            1323,
+                            388,
+                            1374
+                           ],
+                           "text": "rss: 201M / 0B",
+                           "id": "app_label"
+                          }
+                         ]
+                        },
+                        {
+                         "class": "FrameLayout",
+                         "box": [
+                          414,
+                          1296,
+                          467,
+                          1349
+                         ],
+                         "children": [
+                          {
+                           "class": "ImageView",
+                           "box": [
+                            414,
+                            1296,
+                            467,
+                            1349
+                           ],
+                           "id": "chevron"
+                          }
+                         ]
+                        }
+                       ]
+                      }
+                     ]
+                    }
+                   ]
+                  },
+                  {
+                   "class": "FrameLayout",
+                   "box": [
+                    47,
+                    1428,
+                    1033,
+                    1554
+                   ],
+                   "id": "qs_footer",
+                   "children": [
+                    {
+                     "class": "LinearLayout",
+                     "box": [
+                      47,
+                      1428,
+                      1033,
+                      1554
+                     ],
+                     "children": [
+                      {
+                       "class": "ViewGroup",
+                       "box": [
+                        506,
+                        1480,
+                        573,
+                        1501
+                       ],
+                       "desc": "Page 2 of 3",
+                       "id": "footer_page_indicator",
+                       "children": [
+                        {
+                         "class": "ImageView",
+                         "box": [
+                          506,
+                          1480,
+                          548,
+                          1501
+                         ]
+                        },
+                        {
+                         "class": "ImageView",
+                         "box": [
+                          531,
+                          1480,
+                          573,
+                          1501
+                         ]
+                        },
+                        {
+                         "class": "ImageView",
+                         "box": [
+                          556,
+                          1480,
+                          573,
+                          1501
+                         ]
+                        }
+                       ]
+                      },
+                      {
+                       "class": "FrameLayout",
+                       "box": [
+                        573,
+                        1428,
+                        1033,
+                        1554
+                       ],
+                       "children": [
+                        {
+                         "class": "ImageView",
+                         "box": [
+                          907,
+                          1428,
+                          1033,
+                          1554
+                         ],
+                         "desc": "Edit order of settings.",
+                         "id": "edit",
+                         "clickable": true
+                        }
+                       ]
+                      }
+                     ]
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              },
+              {
+               "class": "FrameLayout",
+               "box": [
+                42,
+                0,
+                1038,
+                526
+               ],
+               "id": "header"
+              },
+              {
+               "class": "LinearLayout",
+               "box": [
+                0,
+                2179,
+                1080,
+                2337
+               ],
+               "id": "qs_footer_actions",
+               "children": [
+                {
+                 "class": "FrameLayout",
+                 "box": [
+                  797,
+                  2200,
+                  923,
+                  2326
+                 ],
+                 "id": "settings_button_container",
+                 "clickable": true,
+                 "children": [
+                  {
+                   "class": "ImageView",
+                   "box": [
+                    833,
+                    2236,
+                    886,
+                    2289
+                   ],
+                   "desc": "Open settings.",
+                   "id": "icon"
+                  }
+                 ]
+                },
+                {
+                 "class": "FrameLayout",
+                 "box": [
+                  923,
+                  2200,
+                  1049,
+                  2326
+                 ],
+                 "id": "pm_lite",
+                 "clickable": true,
+                 "children": [
+                  {
+                   "class": "ImageView",
+                   "box": [
+                    959,
+                    2236,
+                    1012,
+                    2289
+                   ],
+                   "desc": "Power menu",
+                   "id": "icon"
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "class": "ScrollView",
+           "box": [
+            0,
+            0,
+            1080,
+            2316
+           ],
+           "id": "notification_stack_scroller"
+          },
+          {
+           "class": "ViewGroup",
+           "box": [
+            0,
+            0,
+            1080,
+            315
+           ],
+           "id": "split_shade_status_bar",
+           "children": [
+            {
+             "class": "FrameLayout",
+             "box": [
+              1027,
+              0,
+              1027,
+              126
+             ],
+             "id": "privacy_container",
+             "visible": false
+            },
+            {
+             "class": "LinearLayout",
+             "box": [
+              42,
+              126,
+              1038,
+              252
+             ],
+             "id": "carrier_group",
+             "children": [
+              {
+               "class": "LinearLayout",
+               "box": [
+                884,
+                126,
+                1038,
+                252
+               ],
+               "id": "carrier1",
+               "clickable": true,
+               "children": [
+                {
+                 "class": "TextView",
+                 "box": [
+                  884,
+                  163,
+                  1027,
+                  214
+                 ],
+                 "text": "T-Mobile",
+                 "id": "qs_carrier_text",
+                 "selected": true
+                },
+                {
+                 "class": "View",
+                 "box": [
+                  1027,
+                  126,
+                  1038,
+                  252
+                 ],
+                 "id": "spacer"
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "class": "TextView",
+             "box": [
+              42,
+              27,
+              245,
+              315
+             ],
+             "text": "5:29",
+             "desc": "5:29 AM",
+             "id": "clock"
+            },
+            {
+             "class": "TextView",
+             "box": [
+              42,
+              252,
+              239,
+              315
+             ],
+             "text": "Thu, Dec 24",
+             "id": "date"
+            },
+            {
+             "class": "LinearLayout",
+             "box": [
+              239,
+              252,
+              915,
+              315
+             ],
+             "id": "statusIcons",
+             "children": [
+              {
+               "class": "FrameLayout",
+               "box": [
+                814,
+                254,
+                860,
+                312
+               ],
+               "desc": "Wifi signal full.",
+               "id": "wifi_combo",
+               "children": [
+                {
+                 "class": "LinearLayout",
+                 "box": [
+                  821,
+                  254,
+                  860,
+                  312
+                 ],
+                 "id": "wifi_group",
+                 "children": [
+                  {
+                   "class": "FrameLayout",
+                   "box": [
+                    821,
+                    263,
+                    860,
+                    302
+                   ],
+                   "id": "wifi_combo",
+                   "children": [
+                    {
+                     "class": "ImageView",
+                     "box": [
+                      821,
+                      263,
+                      860,
+                      302
+                     ],
+                     "id": "wifi_signal"
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              },
+              {
+               "class": "FrameLayout",
+               "box": [
+                860,
+                254,
+                899,
+                312
+               ],
+               "desc": "Phone signal full.",
+               "id": "mobile_combo",
+               "children": [
+                {
+                 "class": "LinearLayout",
+                 "box": [
+                  860,
+                  254,
+                  899,
+                  312
+                 ],
+                 "id": "mobile_group",
+                 "children": [
+                  {
+                   "class": "FrameLayout",
+                   "box": [
+                    860,
+                    263,
+                    899,
+                    302
+                   ],
+                   "children": [
+                    {
+                     "class": "ImageView",
+                     "box": [
+                      860,
+                      263,
+                      899,
+                      302
+                     ],
+                     "id": "mobile_signal"
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "class": "LinearLayout",
+             "box": [
+              915,
+              252,
+              1038,
+              315
+             ],
+             "desc": "Battery charging, 100 percent.",
+             "id": "batteryRemainingIcon",
+             "children": [
+              {
+               "class": "ImageView",
+               "box": [
+                915,
+                266,
+                935,
+                300
+               ]
+              },
+              {
+               "class": "TextView",
+               "box": [
+                935,
+                252,
+                1038,
+                315
+               ],
+               "text": "100%",
+               "id": "battery_percentage_view"
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "class": "LinearLayout",
+       "box": [
+        0,
+        63,
+        1080,
+        2400
+       ],
+       "id": "keyguard_message_area_container"
+      }
+     ]
+    }
+   }
+  ],
+  "elements": [
+   {
+    "n": 1,
+    "box": [
+     0,
+     0,
+     1080,
+     2400
+    ],
+    "path": "0/0"
+   },
+   {
+    "n": 2,
+    "box": [
+     42,
+     357,
+     1038,
+     483
+    ],
+    "path": "0/4/2/1/0/0/0/0"
+   },
+   {
+    "n": 3,
+    "box": [
+     42,
+     357,
+     1038,
+     483
+    ],
+    "path": "0/4/2/1/0/0/0/0/0"
+   },
+   {
+    "n": 4,
+    "box": [
+     42,
+     525,
+     1038,
+     1428
+    ],
+    "path": "0/4/2/1/0/0/0/1"
+   },
+   {
+    "n": 5,
+    "box": [
+     42,
+     525,
+     435,
+     735
+    ],
+    "path": "0/4/2/1/0/0/0/1/0/0"
+   },
+   {
+    "n": 6,
+    "box": [
+     456,
+     525,
+     943,
+     735
+    ],
+    "path": "0/4/2/1/0/0/0/1/0/1"
+   },
+   {
+    "n": 7,
+    "box": [
+     42,
+     756,
+     435,
+     966
+    ],
+    "path": "0/4/2/1/0/0/0/1/0/2"
+   },
+   {
+    "n": 8,
+    "box": [
+     456,
+     756,
+     943,
+     966
+    ],
+    "path": "0/4/2/1/0/0/0/1/0/3"
+   },
+   {
+    "n": 9,
+    "box": [
+     42,
+     987,
+     435,
+     1197
+    ],
+    "path": "0/4/2/1/0/0/0/1/0/4"
+   },
+   {
+    "n": 10,
+    "box": [
+     456,
+     987,
+     943,
+     1197
+    ],
+    "path": "0/4/2/1/0/0/0/1/0/5"
+   },
+   {
+    "n": 11,
+    "box": [
+     42,
+     525,
+     499,
+     735
+    ],
+    "path": "0/4/2/1/0/0/0/1/1/0"
+   },
+   {
+    "n": 12,
+    "box": [
+     42,
+     756,
+     499,
+     966
+    ],
+    "path": "0/4/2/1/0/0/0/1/1/1"
+   },
+   {
+    "n": 13,
+    "box": [
+     42,
+     987,
+     499,
+     1197
+    ],
+    "path": "0/4/2/1/0/0/0/1/1/2"
+   },
+   {
+    "n": 14,
+    "box": [
+     42,
+     1218,
+     499,
+     1428
+    ],
+    "path": "0/4/2/1/0/0/0/1/1/3"
+   },
+   {
+    "n": 15,
+    "box": [
+     506,
+     1480,
+     573,
+     1501
+    ],
+    "path": "0/4/2/1/0/0/0/2/0/0"
+   },
+   {
+    "n": 16,
+    "box": [
+     907,
+     1428,
+     1033,
+     1554
+    ],
+    "path": "0/4/2/1/0/0/0/2/0/1/0"
+   },
+   {
+    "n": 17,
+    "box": [
+     797,
+     2200,
+     923,
+     2326
+    ],
+    "path": "0/4/2/1/0/2/0"
+   },
+   {
+    "n": 18,
+    "box": [
+     923,
+     2200,
+     1049,
+     2326
+    ],
+    "path": "0/4/2/1/0/2/1"
+   },
+   {
+    "n": 19,
+    "box": [
+     884,
+     126,
+     1038,
+     252
+    ],
+    "path": "0/4/2/3/1/0"
+   },
+   {
+    "n": 20,
+    "box": [
+     42,
+     27,
+     245,
+     315
+    ],
+    "path": "0/4/2/3/2"
+   },
+   {
+    "n": 21,
+    "box": [
+     42,
+     252,
+     239,
+     315
+    ],
+    "path": "0/4/2/3/3"
+   },
+   {
+    "n": 22,
+    "box": [
+     814,
+     254,
+     860,
+     312
+    ],
+    "path": "0/4/2/3/4/0"
+   },
+   {
+    "n": 23,
+    "box": [
+     860,
+     254,
+     899,
+     312
+    ],
+    "path": "0/4/2/3/4/1"
+   },
+   {
+    "n": 24,
+    "box": [
+     915,
+     252,
+     1038,
+     315
+    ],
+    "path": "0/4/2/3/5"
+   },
+   {
+    "n": 25,
+    "box": [
+     935,
+     252,
+     1038,
+     315
+    ],
+    "path": "0/4/2/3/5/1"
+   }
+  ]
+ }
+}

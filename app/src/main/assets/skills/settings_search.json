@@ -1,0 +1,19 @@
+{
+ "id": "settings_search",
+ "triggers": [
+  "^(?:find|look for|search for)\\s+(?:the\\s+)?(?<query>.+?)\\s+settings?$",
+  "^search settings for\\s+(?<query>.+)$"
+ ],
+ "starts": "com.android.settings",
+ "usual_path": "open Settings → tap Search → type the words",
+ "steps": [
+  {"do": "open_app", "name": "Settings", "fresh": true, "skip_if_in": "com.android.settings|com.google.android.settings.intelligence",
+   "skip_if": [{"kind": "button|text field", "label": "(?i)^search"}, {"kind": "text field", "state": "focused"}]},
+  {"do": "tap", "match": {"kind": "button|text field", "label": "(?i)^search"},
+   "skip_if": {"kind": "text field", "state": "focused"},
+   "expect": {"screen": "text field[^\\n]*focused"}},
+  {"do": "type", "match": {"kind": "text field", "state": "focused"}, "text": "{query}",
+   "expect": {"screen": "(?i){query}"}}
+ ],
+ "checks": [{"kind": "screen", "expect": "(?i)^\\[\\d+\\] (?:item|button|text(?! field)) \"(?:[^\"\\n]*(?:, |[/>\u203a] ?))?{query}(?=[\",]|\\s*[/>\u203a])", "says": "results for the search show"}]
+}

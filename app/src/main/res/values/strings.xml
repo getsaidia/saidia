@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Saidia</string>
+    <string name="accessibility_label">Saidia</string>
+    <string name="accessibility_description">Lets Saidia read the text and buttons on your screen and tap, type and scroll for you, only while a task you started is running.</string>
+</resources>

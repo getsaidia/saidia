@@ -1,0 +1,92 @@
+{
+ "source": "pixel7-gemma4e2b-1/brightness-min_w1_r1.jsonl",
+ "limit": 15,
+ "first": "4fdc36ceaa3cdb32",
+ "steps": [
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "open_quick_settings",
+   "wait": false,
+   "before": "4fdc36ceaa3cdb32",
+   "after": "4228f8346dc3d39d"
+  },
+  {
+   "outcome": "unchanged",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [8]",
+   "wait": false,
+   "before": "4228f8346dc3d39d",
+   "after": "4228f8346dc3d39d"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [27]",
+   "wait": false,
+   "before": "4228f8346dc3d39d",
+   "after": "a22057884c3f2baa"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [11]",
+   "wait": false,
+   "before": "a22057884c3f2baa",
+   "after": "75eec6bcc937c4b0"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [6]",
+   "wait": false,
+   "before": "75eec6bcc937c4b0",
+   "after": "6d403dbe83857854"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [4]",
+   "wait": false,
+   "before": "6d403dbe83857854",
+   "after": "75eec6bcc937c4b0"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [6]",
+   "wait": false,
+   "before": "75eec6bcc937c4b0",
+   "after": "23adcabf8aab396b"
+  },
+  {
+   "outcome": "ok",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [4]",
+   "wait": false,
+   "before": "23adcabf8aab396b",
+   "after": "75eec6bcc937c4b0"
+  },
+  {
+   "outcome": "failed",
+   "kind": "action",
+   "by": "model",
+   "key": "tap [6]",
+   "wait": false,
+   "before": "75eec6bcc937c4b0",
+   "after": "75eec6bcc937c4b0"
+  }
+ ],
+ "expected": {
+  "step": 9,
+  "kind": "repeat"
+ }
+}

@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+      Development phones only: lets Valet switch its own accessibility service back on after
+      the phone kills it. Only adb can grant it (see hands/ServiceKeeper.kt); without it,
+      nothing changes. Ordinary apps can't get it.
+    -->
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- Asks "let Valet keep running?" in one system dialog (setup's Keep Valet running). -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <!-- Trusted shortcuts set timers and alarms through the clock app (hands/Shortcuts.kt). -->
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM" />
+    <!-- "Valet is working" with Stop, while a task runs (hands/WorkingNotice.kt). -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- The brain (brain/): your server, Gemini or Claude, and Gemma's one-time download. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Saidia's own "No internet" check (Tasks). Declared here, not left to a library. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- "Call my mother", "tell my mother I'm late" (people/): finding the name you say among
+         your contacts, on the phone only, and ringing after your yes on the card. Contacts is
+         asked for on Settings > People. Phone calls is asked for there, or right after your first
+         Allow on a call's card; without it, the dialler opens and you tap Call. READ_PHONE_STATE
+         (asked with it, one question) shows which SIMs there are, so a phone with two can ask you
+         which one (people/PhoneCalls.kt). -->
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <!-- Calling isn't needed to install: tablets without a SIM still get Valet. -->
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+    <!-- Voice in: the Home screen's mic (voice/SpeechInput.kt). Asked for the first time you tap it. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Hearing you while another app is in front, during a spoken task and its conversation
+         (voice/VoiceSession.kt): Android allows the mic from the background only through this. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <!-- Added by androidx.credentials (Google sign-in) for passkeys, which Saidia doesn't use. -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" tools:node="remove" />
+    <uses-permission android:name="android.permission.USE_FINGERPRINT" tools:node="remove" />
+
+    <!-- Lets open_app see which apps are installed: only those with an icon on the home screen. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+        <!-- Voice in and out: Android's speech recogniser and text-to-speech engine (Android 11+ hides them otherwise). -->
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+        <!-- The Clock app, whose ringing notification's Stop button stops an alarm its intents didn't. -->
+        <intent>
+            <action android:name="android.intent.action.SET_ALARM" />
+        </intent>
+        <!-- The messages app a filled-in text opens in (Action.Sms): the person taps Send. -->
+        <intent>
+            <action android:name="android.intent.action.SENDTO" />
+            <data android:scheme="smsto" />
+        </intent>
+        <!-- Which app is the home screen, so the screen's first line can say "App: Home screen" -->
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.HOME" />
+        </intent>
+        <!-- Whether there's a dialer, one of the signals that the device is a phone (people/PhoneCalls.canCall). -->
+        <intent>
+            <action android:name="android.intent.action.DIAL" />
+            <data android:scheme="tel" />
+        </intent>
+        <!-- Whether WhatsApp is installed, before a WhatsApp call is offered (people/WhatsAppCalls.kt). -->
+        <package android:name="com.whatsapp" />
+    </queries>
+
+    <!-- No backup and no copy to a new phone (res/xml/data_extraction_rules.xml says why). allowBackup alone
+         isn't enough: from Android 12, some phones still copy the app's files to a new phone. -->
+    <application
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/full_backup_content"
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar"
+        android:usesCleartextTraffic="true">
+        <!-- Cleartext: plain http to your own Ollama, over USB (127.0.0.1) or Tailscale (encrypted by Tailscale itself). -->
+
+        <!-- ONNX Runtime's telemetry (Microsoft's 1DS HttpClient), which its library starts at every app start:
+             removed. "Nothing leaves the phone before the wake word"; WakeOnnx also turns it off. -->
+        <provider
+            android:name="ai.onnxruntime.TelemetryInitializer"
+            android:authorities="${applicationId}.onnxruntime_telemetry_initializer"
+            tools:node="remove" />
+
+        <!-- androidx.emoji2's EmojiCompat asks Google Play services for its emoji font at startup (a download
+             on Saidia's behalf): removed, emoji use the system font. -->
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="${applicationId}.androidx-startup"
+            android:exported="false"
+            tools:node="merge">
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                tools:node="remove" />
+        </provider>
+
+        <!-- Gemma on the phone's GPU (LiteRT-LM); without them it runs on the CPU. -->
+        <uses-native-library android:name="libvndksupport.so" android:required="false" />
+        <uses-native-library android:name="libOpenCL.so" android:required="false" />
+
+        <!-- The answer you type into the notification when the model asks you something. -->
+        <receiver android:name=".brain.Tasks$AnswerReceiver" android:exported="false" />
+
+        <service
+            android:name=".hands.WorkingNotice"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Shows the person that Saidia is working their phone during a task they started, with a Stop button" />
+        </service>
+
+        <service
+            android:name=".voice.VoiceSession"
+            android:exported="false"
+            android:foregroundServiceType="microphone" />
+
+        <!--
+          Reads the notifications in the shade when you ask "what are my new notifications?"
+          (task 8; hands/Notifications.kt). Only the system may bind to it; you switch it on in
+          Settings > Notification access. Nothing is read until you ask.
+        -->
+        <service
+            android:name=".hands.ValetNotificationListener"
+            android:label="@string/app_name"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+        <receiver android:name=".hands.BootReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Asks for Phone calls in the middle of a call task (hands/CallPermission.kt): see-through,
+             in a task of its own, so the app underneath comes back when it closes. -->
+        <activity
+            android:name=".hands.CallPermissionActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+          The accessibility service: Valet's "hands". Only the system may bind to it
+          (BIND_ACCESSIBILITY_SERVICE). You switch it on in Settings > Accessibility.
+        -->
+        <service
+            android:name=".hands.ValetAccessibilityService"
+            android:label="@string/accessibility_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/valet_accessibility_service" />
+        </service>
+
+        <!-- "Share this run": a zip of one run's log and screenshots, only when the person shares it. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.runs"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/share_paths" />
+        </provider>
+    </application>
+</manifest>
