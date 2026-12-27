@@ -1,11 +1,20 @@
 
+
+
+
+
+
+
+
 # Saidia
 
 Saidia is an Android app that uses your phone for you. You say or type what you want, such as
 "turn on dark mode" or "set a timer for ten minutes", and it opens apps, taps, types and scrolls
 until it's done. You can stop it at any time.
 
-https://github.com/user-attachments/assets/f0cf1d9d-44dd-4573-81f7-9b753ff4ba89
+https://github.com/user-attachments/assets/07c990d6-594b-428e-b03a-af3818b99be6
+
+https://github.com/user-attachments/assets/a1e18046-d7e2-4e22-bef2-70dfca8903e9
 
 An unedited recording: someone asks Saidia to search YouTube for piano music, and Saidia opens the results.
 
